@@ -1,0 +1,27 @@
+name: Sonda SUAP (investigação)
+
+# Manual apenas: descobre como a consulta pública do SUAP funciona,
+# rodando da rede do GitHub (que o SUAP aceita). Não publica nada.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Rodar a sonda do SUAP
+        run: python3 scripts/sonda_suap.py
+
+      - name: Guardar amostras das páginas
+        uses: actions/upload-artifact@v4
+        with:
+          name: sonda-suap
+          path: sonda/
+          retention-days: 14
