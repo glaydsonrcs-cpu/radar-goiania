@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Goiânia — o que cada vereador faz, com dado oficial</title>
+<style>
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff;color:#1a1a1a;line-height:1.5}
+  header,main,footer{max-width:860px;margin:0 auto;padding:16px}
+  header{border-bottom:3px solid #0b6e4f}
+  h1{font-size:1.6rem;margin:.2em 0} h2{font-size:1.25rem;margin-top:1.6em} h3{font-size:1.05rem}
+  .sub{color:#444} .aviso{background:#fff8e1;border:1px solid #e0c36a;border-radius:8px;padding:12px;margin:14px 0;font-size:.95rem}
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+  nav a{border:1px solid #0b6e4f;color:#0b6e4f;border-radius:999px;padding:6px 14px;text-decoration:none;font-size:.95rem}
+  nav a.ativo{background:#0b6e4f;color:#fff}
+  input[type=search]{width:100%;padding:12px;font-size:1rem;border:1px solid #999;border-radius:8px}
+  .card{border:1px solid #ddd;border-radius:10px;padding:14px;margin:10px 0}
+  .card a.nome{font-weight:700;font-size:1.05rem;color:#0b4f8a;text-decoration:none}
+  .nums{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px;font-size:.95rem}
+  .nums b{font-size:1.15rem} .fonte{font-size:.8rem;color:#555}
+  details{border:1px solid #ddd;border-radius:10px;padding:10px 14px;margin:10px 0}
+  summary{cursor:pointer;font-weight:600}
+  .item{border-top:1px solid #eee;padding:10px 0;font-size:.95rem}
+  .item .meta{color:#555;font-size:.85rem}
+  a{color:#0b4f8a} footer{color:#555;font-size:.9rem;border-top:1px solid #ddd;margin-top:30px}
+  .tag{display:inline-block;background:#eef6f2;border:1px solid #bcd8cb;border-radius:999px;padding:1px 9px;font-size:.8rem;margin-right:4px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Radar Goiânia</h1>
+  <p class="sub">O que cada vereador de Goiânia faz, só com dado oficial da Câmara. Sem nota, sem opinião: só o dado, com link pra fonte.</p>
+  <nav id="nav">
+    <a href="#vereadores">Vereadores</a>
+    <a href="#bairro">Buscar por bairro ou rua</a>
+    <a href="#repetidos">Pedidos que voltam</a>
+    <a href="#como-conferimos">Como conferimos</a>
+  </nav>
+</header>
+<main id="app">Carregando…</main>
+<footer>
+  <p>Projeto cidadão, sem vínculo com a Câmara. Achou um erro? Avise para correção
+  abrindo uma <a href="https://github.com/glaydsonrcs-cpu/radar-goiania/issues">issue no GitHub</a>.
+  Só mostramos contato público de gabinete. Dado ausente não é falta: se a fonte não registrou, a gente diz que não registrou.</p>
+  <p id="gerado"></p>
+</footer>
+<script src="data.js"></script>
+<script>
+const D = window.RADAR;
+const GRUPOS = {
+  pedidos_de_melhoria: "Pedidos de melhoria nos bairros",
+  perguntas_e_cobrancas: "Perguntas e cobranças",
+  homenagens: "Homenagens",
+  propostas_de_lei: "Propostas de lei",
+  outros: "Outros"
+};
+const esc = s => (s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm = s => (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+document.getElementById("gerado").textContent =
+  "Dados coletados em " + new Date(D.gerado_em).toLocaleString("pt-BR") +
+  " das pautas oficiais de sessões (2025–2026) e da página oficial de parlamentares.";
+
+function itemHTML(p){
+  return `<div class="item">
+    <div><b>${esc(p.tipo)} nº ${p.numero}/${p.ano}</b> — criado em ${esc(p.criacao)}</div>
+    <div>${esc(p.ementa || p.assunto || "(sem resumo na pauta)")}</div>
+    <div class="meta">Autoria na pauta: ${esc(p.autoria_bruta)} ·
+      entrou em pauta ${p.vezes_em_pauta}x (${p.datas_pauta.join(", ")}) ·
+      <a href="${p.fonte}" target="_blank" rel="noopener">ver na pauta oficial (PDF)</a></div>
+  </div>`;
+}
+
+function telaVereadores(){
+  const cards = D.vereadores.map(v => {
+    const r = D.por_vereador[v.nome_curto] || {total_em_pauta:0, por_grupo:{}};
+    const g = r.por_grupo;
+    return `<div class="card">
+      <a class="nome" href="#vereador/${encodeURIComponent(v.nome_curto)}">${esc(v.nome_curto)}</a>
+      <span class="tag">${esc(v.partido)}</span>
+      <div class="nums">
+        <span><b>${r.total_em_pauta}</b> propostas em pauta</span>
+        <span><b>${g.pedidos_de_melhoria||0}</b> melhoria</span>
+        <span><b>${g.perguntas_e_cobrancas||0}</b> cobranças</span>
+        <span><b>${g.homenagens||0}</b> homenagens</span>
+        <span><b>${g.propostas_de_lei||0}</b> propostas de lei</span>
+      </div>
+      <div class="fonte">Fonte dos números: pautas oficiais de sessões 2025–2026
+        (<a href="${D.fontes.pautas}" target="_blank" rel="noopener">página oficial</a>).
+        Ficha: <a href="${v.fonte}" target="_blank" rel="noopener">página oficial do parlamentar</a>.</div>
+    </div>`;
+  }).join("");
+  return `<div class="aviso"><b>Leia antes:</b> ${esc(D.aviso_escopo)}</div>
+    <h2>Vereadores (${D.vereadores.length} fichas oficiais)</h2>
+    <p>Mesma régua para todos, de todos os partidos. Toque num nome para ver proposta por proposta.</p>${cards}`;
+}
+
+function telaVereador(nome){
+  const v = D.vereadores.find(x => x.nome_curto === nome);
+  if(!v) return "<p>Vereador não encontrado.</p>";
+  const minhas = D.propostas.filter(p => p.autores.includes(nome));
+  const grupos = Object.keys(GRUPOS).map(g => {
+    const itens = minhas.filter(p => p.grupo === g)
+      .sort((a,b) => b.criacao.split("/").reverse().join("") .localeCompare(a.criacao.split("/").reverse().join("")));
+    return `<details ${g==="pedidos_de_melhoria"?"open":""}>
+      <summary>${GRUPOS[g]} (${itens.length})</summary>
+      ${itens.length ? itens.map(itemHTML).join("") : "<p>Nenhum item neste grupo nas pautas coletadas.</p>"}
+    </details>`;
+  }).join("");
+  return `<p><a href="#vereadores">← todos os vereadores</a></p>
+    <h2>${esc(v.nome_curto)} <span class="tag">${esc(v.partido)}</span></h2>
+    <p>${esc(v.nome)}${v.gabinete ? " · Gabinete " + esc(v.gabinete) : ""}
+    ${v.email_publico ? ` · <a href="mailto:${esc(v.email_publico)}">${esc(v.email_publico)}</a> (contato público)` : ""}
+    · <a href="${v.fonte}" target="_blank" rel="noopener">ficha oficial</a></p>
+    <p><b>${minhas.length}</b> propostas de autoria dele(a) entraram em pauta em 2025–2026.
+    Presença nas sessões: a Câmara publica em PDF escaneado, sem texto —
+    <a href="${D.fontes.frequencia}" target="_blank" rel="noopener">veja o relatório oficial de frequência</a>
+    (a gente não inventa número que não dá pra ler da fonte).
+    Votações nominais: sem fonte oficial estruturada encontrada, por isso não mostramos.</p>
+    ${grupos}`;
+}
+
+function telaBairro(termo){
+  termo = termo || "";
+  let resultado = "";
+  if(termo.trim().length >= 3){
+    const t = norm(termo);
+    const achados = D.propostas.filter(p =>
+      norm(p.ementa + " " + p.assunto + " " + (p.locais||[]).join(" ")).includes(t));
+    resultado = `<p><b>${achados.length}</b> proposta(s) em pauta citam “${esc(termo)}”:</p>` +
+      achados.slice(0,200).map(p => `<div class="card">
+        <div class="meta">${esc(p.autores.join(", ") || p.autoria_bruta)} · ${GRUPOS[p.grupo]}</div>
+        ${itemHTML(p)}</div>`).join("") +
+      (achados.length > 200 ? "<p>Mostrando as 200 primeiras. Refine a busca.</p>" : "");
+  }
+  return `<h2>Buscar por bairro ou rua</h2>
+    <p>Digite o nome do bairro ou da rua e veja tudo o que foi pedido para lá nas pautas de 2025–2026, e por quem.</p>
+    <input type="search" id="busca" placeholder="Ex.: Jardim América, Rua 74, Setor Bueno…" value="${esc(termo)}">
+    <div id="resultado">${resultado}</div>`;
+}
+
+function telaRepetidos(){
+  const itens = D.repetidos.map(r => `<details>
+    <summary>${esc(r.local)} — ${esc(r.servico)}: ${r.vezes} pedidos</summary>
+    ${r.itens.map(i => `<div class="item"><b>${esc(i.tipo)} nº ${i.numero}/${i.ano}</b> · ${esc(i.data)} ·
+      ${esc((i.autores||[]).join(", "))}<br>${esc(i.ementa)}
+      <div class="meta"><a href="${i.fonte}" target="_blank" rel="noopener">pauta oficial (PDF)</a></div></div>`).join("")}
+  </details>`).join("");
+  return `<h2>Pedidos que voltam para o mesmo lugar</h2>
+    <div class="aviso">Pedido repetido <b>não prova</b> que a Prefeitura ignorou: pode ser o mesmo
+    problema voltando, pedidos de vereadores diferentes, ou serviço feito e pedido de novo.
+    Mostramos a contagem e as datas para você julgar.</div>${itens || "<p>Nenhum caso com 2+ repetições.</p>"}`;
+}
+
+function telaComoConferimos(){
+  const r = D.resumo;
+  return `<h2>Como conferimos</h2>
+  <h3>De onde vêm os números</h3>
+  <ul>
+    <li><b>Propostas:</b> pautas oficiais de sessões em PDF
+      (<a href="${D.fontes.pautas}" target="_blank" rel="noopener">página oficial</a>).
+      Lemos ${r.pautas_lidas} pautas de 2025–2026 e achamos ${r.propostas_unicas} propostas únicas
+      (a mesma proposta aparece em várias pautas; contamos uma vez só, por tipo+número+ano).</li>
+    <li><b>Vereadores, partido e contato:</b> <a href="${D.fontes.parlamentares}" target="_blank" rel="noopener">página oficial de parlamentares</a> e a ficha de cada um.</li>
+    <li><b>SUAP</b> (sistema de consulta de processos): ${esc(D.fonte_suap.observacao)}
+      Endereço oficial: <a href="${D.fontes.suap}" target="_blank" rel="noopener">consulta pública do SUAP</a>.</li>
+  </ul>
+  <h3>O que NÃO mostramos (e por quê)</h3>
+  <ul>
+    <li><b>Total de propostas apresentadas:</b> pauta só mostra o que entrou em sessão. Quem apresentou e não pautou não aparece aqui — por isso o número se chama “propostas em pauta”.</li>
+    <li><b>Presença:</b> os relatórios mensais de frequência são PDFs escaneados, sem camada de texto
+      (<a href="${D.fontes.frequencia}" target="_blank" rel="noopener">página oficial</a>). Sem leitura confiável, não publicamos número.</li>
+    <li><b>Votações nominais:</b> não encontramos fonte oficial estruturada. Não inventamos.</li>
+  </ul>
+  <h3>Como classificamos (mesma regra para todos)</h3>
+  <ol>
+    <li><b>Homenagens</b> — se o assunto/resumo fala em homenagem, sessão especial/solene, moção de aplauso ou pesar, título de cidadão, comenda, medalha, denominação de logradouro ou data comemorativa.</li>
+    <li><b>Propostas de lei</b> — projeto de lei, lei complementar, resolução, decreto legislativo ou emenda que não caiu na regra 1.</li>
+    <li><b>Perguntas e cobranças</b> — requerimento pedindo informação, esclarecimento, convocação, audiência pública ou fiscalização.</li>
+    <li><b>Pedidos de melhoria</b> — requerimento com palavras de obra/serviço (tapa-buraco, pavimentação, iluminação, limpeza, roçagem, poda, esgoto, sinalização, reforma, construção etc.).</li>
+    <li><b>Outros</b> — o que não caiu em nenhuma regra acima.</li>
+  </ol>
+  <p>A classificação é automática, por palavra-chave no assunto/resumo oficial. Pode errar em casos limítrofes;
+  por isso cada item mostra o texto oficial e o link da pauta. Achou erro? Avise pela
+  <a href="https://github.com/glaydsonrcs-cpu/radar-goiania/issues">página de issues no GitHub</a>.</p>
+  <h3>Estimativas e limites</h3>
+  <ul>
+    <li>Autoria “e OUTROS” na pauta: contamos só os autores nomeados.</li>
+    <li>Busca por bairro/rua lê o texto do resumo; se a pauta não cita o local, não aparece.</li>
+    <li>“Pedidos que voltam” agrupa por serviço + local citado no texto; nomes de local escritos de jeitos diferentes podem não agrupar.</li>
+  </ul>`;
+}
+
+function rota(){
+  const h = location.hash || "#vereadores";
+  document.querySelectorAll("#nav a").forEach(a =>
+    a.classList.toggle("ativo", h.startsWith(a.getAttribute("href"))));
+  const app = document.getElementById("app");
+  if(h.startsWith("#vereador/")) app.innerHTML = telaVereador(decodeURIComponent(h.slice(10)));
+  else if(h.startsWith("#bairro")) {
+    app.innerHTML = telaBairro("");
+    const input = document.getElementById("busca");
+    input.addEventListener("input", () => {
+      const pos = input.selectionStart;
+      document.getElementById("resultado").innerHTML =
+        telaBairro(input.value).split('<div id="resultado">')[1].replace(/<\/div>$/,"");
+      input.focus(); input.setSelectionRange(pos, pos);
+    });
+  }
+  else if(h.startsWith("#repetidos")) app.innerHTML = telaRepetidos();
+  else if(h.startsWith("#como-conferimos")) app.innerHTML = telaComoConferimos();
+  else app.innerHTML = telaVereadores();
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange", rota); rota();
+</script>
+</body>
+</html>
