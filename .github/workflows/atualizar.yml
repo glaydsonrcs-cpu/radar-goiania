@@ -1,0 +1,70 @@
+name: Atualizar Radar Goiânia
+
+# Robô diário: coleta os dados oficiais de novo, valida e republica o site.
+# Se a coleta vier incompleta/estranha, scripts/coletar.py sai com erro,
+# este workflow falha e NADA é publicado — o site fica na última versão boa.
+on:
+  schedule:
+    # 06:00 UTC = 03:00 no horário de Brasília
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  coletar-e-publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Restaurar cache dos PDFs das pautas
+        uses: actions/cache@v4
+        with:
+          path: data/cache
+          key: pautas-pdf-${{ github.run_id }}
+          restore-keys: |
+            pautas-pdf-
+
+      - name: Instalar pdftotext (poppler) e curl
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils curl
+
+      - name: Coletar dados oficiais e validar
+        run: python3 scripts/coletar.py
+
+      - name: Commitar dados atualizados, se mudaram
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/data.json site/data.js
+          if git diff --cached --quiet; then
+            echo "Dados sem mudança; nada para commitar."
+          else
+            git commit -m "Atualiza dados do Radar Goiânia ($(date -u +%F))"
+            git push
+          fi
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Enviar a pasta site/ para o Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Publicar no GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
