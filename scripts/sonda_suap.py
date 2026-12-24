@@ -39,7 +39,7 @@ def resumir(nome, pagina):
     links = sorted(set(re.findall(r'href="([^"]*(?:processo|consulta)[^"]*)"', pagina, re.I)))
     print(f"[{nome}] links processo/consulta ({len(links)}): {links[:10]}")
     texto = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", pagina))).strip()
-    print(f"[{nome}] texto ({len(texto)} chars): {texto[:600]}")
+    print(f"[{nome}] texto ({len(texto)} chars): {texto[:2500]}")
     print(flush=True)
     return texto
 
@@ -47,7 +47,7 @@ def resumir(nome, pagina):
 print("== certificado ==", flush=True)
 r = subprocess.run("echo | openssl s_client -connect suap.camaragyn.go.gov.br:443 "
                    "-servername suap.camaragyn.go.gov.br 2>/dev/null | "
-                   "openssl x509 -noout -subject -issuer -dates -ext subjectAltName 2>/dev/null; "
+                   "openssl x509 -noout -subject -issuer -dates -ext subjectAltName,authorityInfoAccess 2>/dev/null; "
                    "echo | openssl s_client -connect suap.camaragyn.go.gov.br:443 "
                    "-servername suap.camaragyn.go.gov.br 2>&1 | grep -E 'Verify return code|verify error|depth='",
                    shell=True, capture_output=True, text=True)
@@ -62,5 +62,14 @@ for classificacao in ["PL", "REQ", "IND", "MOC"]:
     q = urlencode({"classificacao": classificacao,
                    "consultapublicaprocesso_form": "Enviar"})
     resumir(f"02-{classificacao}", baixar(f"{BASE}?{q}"))
+
+# 3) Com ano preenchido e buscas por interessado/assunto (descobrir o que retorna lista)
+for nome, params in [
+    ("03-PL-2026", {"classificacao": "PL", "ano": "2026", "consultapublicaprocesso_form": "Enviar"}),
+    ("03-REQ-2026", {"classificacao": "REQ", "ano": "2026", "consultapublicaprocesso_form": "Enviar"}),
+    ("03-ano2026", {"ano": "2026", "consultapublicaprocesso_form": "Enviar"}),
+    ("03-assunto", {"assunto": "recapeamento", "ano": "2026", "consultapublicaprocesso_form": "Enviar"}),
+]:
+    resumir(nome, baixar(f"{BASE}?{urlencode(params)}"))
 
 print("Sonda concluída. Amostras em sonda/ (artefato do workflow).")
