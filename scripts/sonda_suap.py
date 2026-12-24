@@ -57,19 +57,28 @@ print("== consultas (curl -k só na sonda, para ver o conteúdo apesar do certif
 # 1) Página inicial da consulta (sem filtro)
 resumir("01-inicial", baixar(BASE))
 
-# 2) Consultas por classificação, como o coletor já tentava (PL) e outras prováveis
-for classificacao in ["PL", "REQ", "IND", "MOC"]:
-    q = urlencode({"classificacao": classificacao,
-                   "consultapublicaprocesso_form": "Enviar"})
-    resumir(f"02-{classificacao}", baixar(f"{BASE}?{q}"))
+# 2) Paginação, outro ano, filtros e página de detalhe
+def consulta(nome, **params):
+    params["consultapublicaprocesso_form"] = "Enviar"
+    return resumir(nome, baixar(f"{BASE}?{urlencode(params)}"))
 
-# 3) Com ano preenchido e buscas por interessado/assunto (descobrir o que retorna lista)
-for nome, params in [
-    ("03-PL-2026", {"classificacao": "PL", "ano": "2026", "consultapublicaprocesso_form": "Enviar"}),
-    ("03-REQ-2026", {"classificacao": "REQ", "ano": "2026", "consultapublicaprocesso_form": "Enviar"}),
-    ("03-ano2026", {"ano": "2026", "consultapublicaprocesso_form": "Enviar"}),
-    ("03-assunto", {"assunto": "recapeamento", "ano": "2026", "consultapublicaprocesso_form": "Enviar"}),
-]:
-    resumir(nome, baixar(f"{BASE}?{urlencode(params)}"))
+consulta("04-PL-2026-p2", classificacao="PL", ano="2026", page="2")
+consulta("04-PL-2025", classificacao="PL", ano="2025")
+consulta("04-PL-2026-assunto", classificacao="PL", ano="2026", assunto="recapeamento")
+consulta("04-PL-2026-autor", classificacao="PL", ano="2026", interessado="Igor Franco")
+detalhe = baixar("https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/11dc8d47-cc9b-4dfe-9f53-2cf7e5952f57/")
+resumir("04-detalhe", detalhe)
+
+# 3) Validar TLS com a intermediária oficial (AIA) em vez de -k
+print("== TLS com intermediária ==", flush=True)
+r = subprocess.run(
+    "curl -s http://yr1.i.lencr.org/ -o /tmp/yr1.der && "
+    "openssl x509 -inform DER -in /tmp/yr1.der -out /tmp/yr1.pem && "
+    "cat /etc/ssl/certs/ca-certificates.crt /tmp/yr1.pem > /tmp/ca-bundle.pem && "
+    "curl -s --cacert /tmp/ca-bundle.pem -o /dev/null -w 'com intermediária: %{http_code}\n' "
+    "https://suap.camaragyn.go.gov.br/camara/consulta_publica/ ; "
+    "openssl x509 -in /tmp/yr1.pem -noout -subject -issuer -dates",
+    shell=True, capture_output=True, text=True)
+print(r.stdout, r.stderr, flush=True)
 
 print("Sonda concluída. Amostras em sonda/ (artefato do workflow).")
