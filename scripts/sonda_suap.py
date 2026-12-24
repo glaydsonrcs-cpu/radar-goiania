@@ -17,7 +17,7 @@ UA = "RadarGoiania/0.1 (projeto cidadao sem fins lucrativos; sonda de consulta p
 BASE = "https://suap.camaragyn.go.gov.br/camara/consulta_publica/"
 
 def baixar(url):
-    r = subprocess.run(["curl", "-sL", "--compressed", "--max-time", "60",
+    r = subprocess.run(["curl", "-skL", "--compressed", "--max-time", "60",
                         "-A", UA, "-w", "\n%{http_code} %{size_download} %{time_total}", url],
                        capture_output=True)
     time.sleep(1.5)
@@ -42,6 +42,17 @@ def resumir(nome, pagina):
     print(f"[{nome}] texto ({len(texto)} chars): {texto[:600]}")
     print(flush=True)
     return texto
+
+# 0) Diagnóstico do certificado (curl rc=60 na primeira sonda: verificação SSL falhou)
+print("== certificado ==", flush=True)
+r = subprocess.run("echo | openssl s_client -connect suap.camaragyn.go.gov.br:443 "
+                   "-servername suap.camaragyn.go.gov.br 2>/dev/null | "
+                   "openssl x509 -noout -subject -issuer -dates -ext subjectAltName 2>/dev/null; "
+                   "echo | openssl s_client -connect suap.camaragyn.go.gov.br:443 "
+                   "-servername suap.camaragyn.go.gov.br 2>&1 | grep -E 'Verify return code|verify error|depth='",
+                   shell=True, capture_output=True, text=True)
+print(r.stdout, r.stderr, flush=True)
+print("== consultas (curl -k só na sonda, para ver o conteúdo apesar do certificado) ==", flush=True)
 
 # 1) Página inicial da consulta (sem filtro)
 resumir("01-inicial", baixar(BASE))
