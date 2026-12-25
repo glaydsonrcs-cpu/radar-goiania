@@ -287,24 +287,184 @@ def casar_autores(propostas, vereadores):
         p["autores"] = autores
     return nao_casados
 
+# ---------------------------------------------------------------- SUAP (coleta)
+# O servidor do SUAP só envia o certificado folha (sem a cadeia intermediária),
+# então a verificação TLS falha. Buscamos a intermediária oficial indicada no
+# próprio certificado (AIA: http://yr1.i.lencr.org/) e montamos um bundle com
+# as CAs do sistema + intermediária: validação completa, sem -k.
+SUAP_BASE = "https://suap.camaragyn.go.gov.br"
+SUAP_CONSULTA = SUAP_BASE + "/camara/consulta_publica/"
+_bundle_suap = None
+
+def bundle_suap():
+    global _bundle_suap
+    if _bundle_suap is not None: return _bundle_suap
+    import tempfile, os
+    tmp = Path(tempfile.mkdtemp(prefix="radar-suap-"))
+    der, pem, bundle = tmp/"yr1.der", tmp/"yr1.pem", tmp/"bundle.pem"
+    r1 = subprocess.run(["curl", "-s", "--max-time", "30", "-A", UA,
+                         "http://yr1.i.lencr.org/", "-o", str(der)], capture_output=True)
+    r2 = subprocess.run(["openssl", "x509", "-inform", "DER", "-in", str(der),
+                         "-out", str(pem)], capture_output=True)
+    sistema = next((p for p in ["/etc/ssl/certs/ca-certificates.crt",
+                                 "/etc/pki/tls/certs/ca-bundle.crt"] if os.path.exists(p)), None)
+    if r1.returncode or r2.returncode or not sistema:
+        log("SUAP: não consegui montar o bundle TLS com a intermediária oficial.")
+        _bundle_suap = False; return _bundle_suap
+    bundle.write_bytes(Path(sistema).read_bytes() + pem.read_bytes())
+    _bundle_suap = str(bundle); return _bundle_suap
+
+def baixar_suap(url, tentativas=3):
+    bundle = bundle_suap()
+    if not bundle: return None
+    for tentativa in range(tentativas):
+        r = subprocess.run(["curl", "-sL", "--compressed", "--max-time", "60",
+                            "--cacert", bundle, "-A", UA, url], capture_output=True)
+        time.sleep(1.0)  # 1 requisição por segundo, como anunciado no User-Agent
+        if r.returncode == 0 and r.stdout: return r.stdout
+        if tentativa < tentativas - 1: time.sleep(3 * (tentativa + 1))
+    return None
+
+RE_SUAP_ITEM = re.compile(
+    r"Processo\s+([\d.]+-\d{2})\s+Visualizar processo completo\s+Assunto:\s*(.+?)\s+"
+    r"Tipo:\s*Legislativo\s+Interessados:\s*(.+?)\s+Setor atual:\s*(\S+)\s+"
+    r"Data de criação:\s*(\d{2}/\d{2}/\d{4})", re.S)
+RE_SUAP_TOTAL = re.compile(r"Total de\s+(\d+)\s+itens")
+RE_SUAP_UUID = re.compile(r"/processo_eletronico/visualizar_processo/([0-9a-f-]{36})/")
+RE_TIPO_ASSUNTO = re.compile(
+    r"^(Projeto de Lei Complementar|Projeto de Lei|Projeto de Resolução|"
+    r"Projeto de Decreto Legislativo|Proposta de Emenda[^0-9]*|Emenda|Requerimento|"
+    r"Moção|Ofício|OFÍCIO|Indicação|Solicita|Dispõe|Altera|Institui|Denomina|Concede|"
+    r"Autoriza|Estabelece|Cria|Declara|Reconhece|Obriga|Proíbe|Veda|Acrescenta|"
+    r"Acresce|Modifica|Revoga|Regulamenta|Assegura|Determina|Inclui|Exclui|"
+    r"Transforma|Desafeta|Permite|Garante|Promove|Implanta|Define|Fixa|Dispensa|"
+    r"Prorroga|Renova|Homenageia|Parabeniza|Repudia|Apela|Requer|Indica|Pede|"
+    r"Solicitação|Comunicação|Memorando|Relatório|Ata|Parecer|Veto|Mensagem|"
+    r"Projeto|Proposta)\b[^0-9]*?(?:n[º°o.]*)?\s*(\d{1,5})?/(\d{4})?", re.I)
+
+def parse_suap_pagina(bruto):
+    """Retorna (total_declarado, itens, restritos) de uma página da consulta."""
+    pagina = bruto.decode("utf-8", "ignore")
+    texto = texto_html(bruto)
+    m = RE_SUAP_TOTAL.search(texto)
+    total = int(m.group(1)) if m else None
+    uuids = RE_SUAP_UUID.findall(pagina)
+    itens, restritos = [], texto.count("Finalizado Restrito") + texto.count("Em trâmite Restrito")
+    achados = list(RE_SUAP_ITEM.finditer(texto))
+    for i, mm in enumerate(achados):
+        processo, assunto, interessados, setor, criacao = [g.strip() for g in mm.groups()]
+        assunto = re.sub(r"\s+", " ", assunto)
+        mt = RE_TIPO_ASSUNTO.match(assunto)
+        tipo = mt.group(1).strip() if mt else "Processo legislativo"
+        numero = int(mt.group(2)) if mt and mt.group(2) else None
+        ano = int(mt.group(3)) if mt and mt.group(3) else int(criacao[-4:])
+        uuid = uuids[i] if i < len(uuids) else None
+        itens.append({
+            "processo": processo, "assunto": assunto, "ementa": assunto,
+            "tipo": tipo, "numero": numero, "ano": ano, "criacao": criacao,
+            "autoria_bruta": interessados, "setor_atual": setor,
+            "fonte": (f"{SUAP_BASE}/processo_eletronico/visualizar_processo/{uuid}/"
+                      if uuid else SUAP_CONSULTA),
+            "origem": "suap",
+        })
+    return total, itens, restritos
+
+def coletar_suap(anos):
+    """Coleta todos os processos legislativos (classificacao=PL) dos anos dados.
+    Retorna (itens, info). Se qualquer página falhar, levanta ValueError para a
+    validação rejeitar a coleta inteira (nunca publicar contagem parcial)."""
+    from urllib.parse import urlencode
+    itens, info = [], {"anos": {}, "restritos": 0}
+    for ano in anos:
+        pagina_n, total_ano, coletados = 1, None, []
+        while True:
+            q = urlencode({"classificacao": "PL", "ano": ano, "page": pagina_n,
+                           "consultapublicaprocesso_form": "Enviar"})
+            bruto = baixar_suap(f"{SUAP_CONSULTA}?{q}")
+            if not bruto:
+                raise ValueError(f"SUAP não respondeu: ano {ano} página {pagina_n}")
+            total, da_pagina, restritos = parse_suap_pagina(bruto)
+            if total is None:
+                raise ValueError(f"SUAP sem total declarado: ano {ano} página {pagina_n}")
+            if total_ano is None: total_ano = total
+            elif total != total_ano:
+                log(f"SUAP {ano}: total mudou durante a coleta {total_ano} -> {total}")
+                total_ano = total
+            coletados += da_pagina; info["restritos"] += restritos
+            log(f"SUAP {ano} p.{pagina_n}: {len(da_pagina)} itens "
+                f"({len(coletados)}/{total_ano})")
+            if pagina_n * 20 >= total_ano: break
+            pagina_n += 1
+            if pagina_n > 200: raise ValueError(f"SUAP {ano}: paginação não termina")
+        # itens restritos não têm assunto público; a diferença total-coletados
+        # deve ser explicada por eles (tolerância pequena para itens novos no meio)
+        faltam = total_ano - len(coletados)
+        info["anos"][str(ano)] = {"total_declarado": total_ano,
+                                  "coletados": len(coletados), "sem_assunto_publico": faltam}
+        if faltam < -5 or faltam > max(30, total_ano * 0.05):
+            raise ValueError(f"SUAP {ano}: coletados {len(coletados)} de {total_ano} "
+                             f"(diferença {faltam} não explicada)")
+        itens += coletados
+    # deduplica por número do processo
+    vistos, unicos = set(), []
+    for it in itens:
+        if it["processo"] not in vistos:
+            vistos.add(it["processo"]); unicos.append(it)
+    return unicos, info
+
+def classificar_suap(it):
+    """Mesma régua do site, adaptada ao assunto do SUAP (documentada no site)."""
+    assunto_n = norm(it["assunto"]); tipo_n = norm(it["tipo"])
+    if "RESSARCIMENTO" in assunto_n or "CEAP" in assunto_n: return "outros"
+    if tipo_n.startswith("PROJETO DE DECRETO"): return "homenagens"
+    if any(k in assunto_n for k in HOMENAGEM): return "homenagens"
+    if tipo_n.startswith(("PROJETO", "PROPOSTA", "EMENDA")): return "propostas_de_lei"
+    if any(k in assunto_n for k in COBRANCA): return "perguntas_e_cobrancas"
+    if any(k in assunto_n for k in MELHORIA): return "pedidos_de_melhoria"
+    # assunto que começa com verbo de lei sem o prefixo "Projeto de Lei"
+    if re.match(r"^(DISPOE|ALTERA|INSTITUI|AUTORIZA|ESTABELECE|CRIA|DECLARA|"
+                r"RECONHECE|OBRIGA|PROIBE|VEDA|ACRESCENTA|ACRESCE|MODIFICA|REVOGA|"
+                r"REGULAMENTA|ASSEGURA|DETERMINA|INCLUI|EXCLUI|TRANSFORMA|DESAFETA|"
+                r"PERMITE|GARANTE|PROMOVE|IMPLANTA|DEFINE|FIXA|DISPENSA|PRORROGA|"
+                r"RENOVA|DENOMINA)\b", assunto_n):
+        return "propostas_de_lei"
+    return "outros"
+
 # ---------------------------------------------------------------- principal
 def main():
     DATA.mkdir(parents=True, exist_ok=True); SITE.mkdir(parents=True, exist_ok=True)
-    suap = tentar_suap(); log("SUAP:", suap["observacao"])
     vereadores = coletar_vereadores()
+    anos = list(range(2025, datetime.now().year + 1))
+    try:
+        apresentadas, suap_info = coletar_suap(anos)
+        suap = {"url": SUAP_CONSULTA, "respondeu": True,
+                "observacao": ("Coleta estruturada ativa: processos legislativos "
+                               "públicos do SUAP, com validação TLS usando a "
+                               "intermediária oficial (o servidor não envia a cadeia)."),
+                "coleta": suap_info}
+    except Exception as e:
+        apresentadas, suap = [], {"url": SUAP_CONSULTA, "respondeu": False,
+            "observacao": f"Coleta SUAP falhou nesta rodada ({e}); mantendo só pautas."}
+        log("SUAP FALHOU:", e)
     propostas, n_pautas, falhas = coletar_pautas()
     frequencia = coletar_frequencia()
     for p in propostas:
         p["grupo"] = classificar(p); p["locais"] = extrair_locais(p)
     nao_casados = casar_autores(propostas, vereadores)
+    for it in apresentadas:
+        it["grupo"] = classificar_suap(it); it["locais"] = extrair_locais(it)
+    nao_casados_suap = casar_autores(apresentadas, vereadores)
 
     grupos = Counter(p["grupo"] for p in propostas)
     por_vereador = {}
     for v in vereadores:
         minhas = [p for p in propostas if v["nome_curto"] in p["autores"]]
+        minhas_ap = [p for p in apresentadas if v["nome_curto"] in p["autores"]]
         por_vereador[v["nome_curto"]] = {
             "total_em_pauta": len(minhas),
-            "por_grupo": dict(Counter(p["grupo"] for p in minhas))}
+            "por_grupo": dict(Counter(p["grupo"] for p in minhas)),
+            "total_apresentadas": len(minhas_ap),
+            "por_grupo_apresentadas": dict(Counter(p["grupo"] for p in minhas_ap))}
     # pedidos repetidos: mesmo serviço + mesmo local, 3+ vezes
     repetidos_map = defaultdict(list)
     for p in propostas:
@@ -324,16 +484,22 @@ def main():
         "fonte_suap": suap,
         "fontes": {"parlamentares": URL_PARLAMENTARES, "pautas": URL_PAUTAS,
                    "frequencia": URL_FREQ, "suap": URL_SUAP},
-        "aviso_escopo": (f"Propostas = itens que entraram em pauta de sessão de 2025 a {datetime.now().year} "
-                         "(PDFs oficiais), deduplicados por tipo+número+ano. Não é o total "
-                         "de propostas apresentadas. Votações nominais: sem fonte oficial "
-                         "estruturada encontrada — não exibidas. Presença: PDFs mensais "
-                         "escaneados, sem texto — números não extraídos, só o link oficial."),
+        "aviso_escopo": ("Dois números diferentes, não confunda: “apresentadas” = processos "
+                         "legislativos públicos registrados no SUAP (sistema oficial da Câmara) "
+                         f"de 2025 a {datetime.now().year}; “em pauta” = itens que entraram em "
+                         "pauta de sessão (PDFs oficiais). Processo restrito no SUAP não tem "
+                         "assunto público e não entra na conta. Votações nominais: sem fonte "
+                         "oficial estruturada — não exibidas. Presença: PDFs escaneados — "
+                         "números não extraídos, só o link oficial."),
         "vereadores": vereadores, "propostas": propostas,
+        "apresentadas": apresentadas,
         "resumo": {"vereadores": len(vereadores), "propostas_unicas": len(propostas),
                    "pautas_lidas": n_pautas, "falhas_download": falhas,
                    "por_grupo": dict(grupos),
-                   "autores_nao_casados": nao_casados.most_common(15)},
+                   "autores_nao_casados": nao_casados.most_common(15),
+                   "apresentadas_total": len(apresentadas),
+                   "apresentadas_por_grupo": dict(Counter(p["grupo"] for p in apresentadas)),
+                   "apresentadas_autores_nao_casados": nao_casados_suap.most_common(15)},
         "por_vereador": por_vereador, "repetidos": repetidos[:60],
         "frequencia_pdfs": frequencia,
     }
@@ -349,6 +515,9 @@ def main():
         antes = anterior.get("resumo", {}).get("propostas_unicas", 0)
         if antes and len(propostas) < antes * 0.8:
             problemas.append(f"queda de propostas: {antes} -> {len(propostas)}")
+        antes_ap = anterior.get("resumo", {}).get("apresentadas_total", 0)
+        if antes_ap and len(apresentadas) < antes_ap * 0.8:
+            problemas.append(f"queda de apresentadas (SUAP): {antes_ap} -> {len(apresentadas)}")
         antes_v = anterior.get("resumo", {}).get("vereadores", 0)
         if antes_v and len(vereadores) < antes_v * 0.9:
             problemas.append(f"queda de vereadores: {antes_v} -> {len(vereadores)}")
