@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T00:14:07.098600+00:00",
+ "gerado_em": "2026-12-25T13:04:34.499883+00:00",
  "fonte_suap": {
   "url": "https://suap.camaragyn.go.gov.br/camara/consulta_publica/",
   "respondeu": true,
@@ -29,115 +29,115 @@
  "aviso_escopo": "Dois números diferentes, não confunda: “apresentadas” = processos legislativos públicos registrados no SUAP (sistema oficial da Câmara) de 2025 a 2026; “em pauta” = itens que entraram em pauta de sessão (PDFs oficiais). Processo restrito no SUAP não tem assunto público e não entra na conta. Votações nominais: sem fonte oficial estruturada — não exibidas. Presença: PDFs escaneados — números não extraídos, só o link oficial.",
  "vereadores": [
   {
-   "nome": "Aava Santiago",
+   "nome": "Aava Santiago Aguiar",
    "nome_curto": "Aava Santiago",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Socialista Brasileiro (PSB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "19",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Aava-Santiago"
   },
   {
-   "nome": "Anselmo Pereira",
+   "nome": "Anselmo Pereira da Silva Sobrinho",
    "nome_curto": "Anselmo Pereira",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Movimento Democrático Brasileiro (MDB)",
+   "email_publico": "anselmopereira@camaragyn.go.gov.br",
+   "gabinete": "35",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Anselmo-Pereira"
   },
   {
-   "nome": "Bessa",
+   "nome": "Wellington de Bessa Oliveira",
    "nome_curto": "Bessa",
    "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "11",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Bessa"
   },
   {
-   "nome": "Bruno Diniz",
+   "nome": "Bruno Diniz Machado",
    "nome_curto": "Bruno Diniz",
    "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "29",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Bruno-Diniz"
   },
   {
-   "nome": "Cabo Senna",
+   "nome": "Nataniel de Sena Soares",
    "nome_curto": "Cabo Senna",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Mobiliza",
+   "email_publico": "cabosennavereador@camaragyn.go.gov.br",
+   "gabinete": "17",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Cabo-Senna"
   },
   {
-   "nome": "Coronel Urzeda",
+   "nome": "Wellington de Urzêda Mota",
    "nome_curto": "Coronel Urzeda",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Liberal (PL)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "22",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Coronel-Urzeda"
   },
   {
-   "nome": "Daniela Da Gilka",
+   "nome": "Daniela Paula de Freitas Fernandes",
    "nome_curto": "Daniela Da Gilka",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Renovador Trabalhista Brasileiro (PRTB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "2",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Daniela-da-Gilka"
   },
   {
-   "nome": "Denicio Trindade",
+   "nome": "Denício Célio Trindade",
    "nome_curto": "Denicio Trindade",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "União Brasil",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "37",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Denicio-Trindade"
   },
   {
-   "nome": "Doutora Rose Cruvinel",
+   "nome": "Maria Roselene Deusdará Cruvinel",
    "nome_curto": "Doutora Rose Cruvinel",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "União Brasil",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "10",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Doutora-Rose-Cruvinel"
   },
   {
-   "nome": "Dr Amarildo",
+   "nome": "Amarildo Pereira Filho",
    "nome_curto": "Dr Amarildo",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "sem informação",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "9",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Dr-Amarildo"
   },
   {
-   "nome": "Dr Gustavo",
+   "nome": "Gustavo Cardoso Gomides",
    "nome_curto": "Dr Gustavo",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Agir",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "36",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Dr-Gustavo"
   },
   {
-   "nome": "Fabricio Rosa",
+   "nome": "Fabrício Silva Rosa",
    "nome_curto": "Fabricio Rosa",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido dos Trabalhadores (PT)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "33",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Fabricio-Rosa"
   },
   {
-   "nome": "Gcm Romario Policarpo",
+   "nome": "Romário Barbosa Policarpo",
    "nome_curto": "Gcm Romario Policarpo",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Cidadania",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "21",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/GCM-Romario-Policarpo"
   },
   {
-   "nome": "Geverson Abel",
+   "nome": "Geverson Abel de Souza Carmo",
    "nome_curto": "Geverson Abel",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Republicanos",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "27",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Geverson-Abel"
   },
   {
@@ -149,27 +149,27 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Henrique-Alves"
   },
   {
-   "nome": "Heyler Leao",
+   "nome": "Heyler Luiz Leão",
    "nome_curto": "Heyler Leao",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Progressistas (PP)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "32",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Heyler-Leao"
   },
   {
-   "nome": "Igor Franco",
+   "nome": "Igor Recelly Franco de Freitas",
    "nome_curto": "Igor Franco",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Podemos",
+   "email_publico": "ver.igorfranco@camaragyn.go.gov.br",
+   "gabinete": "30",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Igor-Franco"
   },
   {
-   "nome": "Isaias Ribeiro",
+   "nome": "Isaías Ribeiro Santana",
    "nome_curto": "Isaias Ribeiro",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Republicanos",
+   "email_publico": "isaiasribeiro@camaragyn.go.gov.br",
+   "gabinete": "16",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Isaias-Ribeiro"
   },
   {
@@ -189,27 +189,27 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Katia"
   },
   {
-   "nome": "Leia Klebia",
+   "nome": "Léia Klebia Araujo e Vieira",
    "nome_curto": "Leia Klebia",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Podemos",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "24",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Leia-Klebia"
   },
   {
-   "nome": "Leo Jose",
+   "nome": "Leonardo José Arantes",
    "nome_curto": "Leo Jose",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Solidariedade",
+   "email_publico": "vereadorleojose@camaragyn.go.gov.br",
+   "gabinete": "14",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Leo-Jose"
   },
   {
-   "nome": "Luan Alves",
+   "nome": "Luan Deodato Machado Alves",
    "nome_curto": "Luan Alves",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Movimento Democrático Brasileiro (MDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "26",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Luan-Alves"
   },
   {
@@ -221,75 +221,75 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Lucas-Kitao"
   },
   {
-   "nome": "Lucas Vergilio",
+   "nome": "Lucas de Castro Santos",
    "nome_curto": "Lucas Vergilio",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Movimento Democrático Brasileiro (MDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "23",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Lucas-Vergilio"
   },
   {
-   "nome": "Major Vitor Hugo",
+   "nome": "Vitor Hugo de Araújo Almeida",
    "nome_curto": "Major Vitor Hugo",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Liberal (PL)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "6",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Major-Vitor-Hugo"
   },
   {
-   "nome": "Markim Goya",
+   "nome": "Marcos Antônio da Silva",
    "nome_curto": "Markim Goya",
    "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "18",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Markim-Goya"
   },
   {
-   "nome": "Marlon",
+   "nome": "Marlon dos Santos Teixeira",
    "nome_curto": "Marlon",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Democrático Trabalhista (PDT)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "28",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Marlon"
   },
   {
-   "nome": "Michel Magul",
+   "nome": "Michel Afif Magul",
    "nome_curto": "Michel Magul",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido da Social Democracia Brasileira (PSDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "25",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Michel-Magul"
   },
   {
    "nome": "Olavo Pires",
    "nome_curto": "Olavo Pires",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Renovador Trabalhista Brasileiro (PRTB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "2",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Olavo-Pires"
   },
   {
-   "nome": "Oseias Varao",
+   "nome": "Oséias Mendes Pereira Varão",
    "nome_curto": "Oseias Varao",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Liberal (PL)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "3",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Oseias-Varao"
   },
   {
-   "nome": "Pedro Azulao Jr",
+   "nome": "Anderson Cruz e Freire",
    "nome_curto": "Pedro Azulao Jr",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Movimento Democrático Brasileiro (MDB)",
+   "email_publico": "pedroazulaojr@camaragyn.go.gov.br",
+   "gabinete": "12",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Pedro-Azulao-Jr"
   },
   {
-   "nome": "Professor Edward",
+   "nome": "Edward Madureira Brasil",
    "nome_curto": "Professor Edward",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido dos Trabalhadores (PT)",
+   "email_publico": "professoredward@camaragyn.go.gov.br",
+   "gabinete": "31",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Professor-Edward"
   },
   {
@@ -303,81 +303,81 @@
   {
    "nome": "Rodrigo Rizzo",
    "nome_curto": "Rodrigo Rizzo",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido da Social Democracia Brasileira (PSDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "25",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Rodrigo-Rizzo"
   },
   {
-   "nome": "Ronilson Reis",
+   "nome": "Ronilson de Souza Reis",
    "nome_curto": "Ronilson Reis",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Solidariedade",
+   "email_publico": "ronilsonreis@camaragyn.go.gov.br",
+   "gabinete": "34",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Ronilson-Reis"
   },
   {
-   "nome": "Sanches Da Federal",
+   "nome": "Luiz Fernando Naves Sanches de Siqueira",
    "nome_curto": "Sanches Da Federal",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Progressistas (PP)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "20",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Sanches-da-Federal"
   },
   {
-   "nome": "Sargento Novandir",
+   "nome": "Novandir Rodrigues da Silva",
    "nome_curto": "Sargento Novandir",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Democrata",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "8",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Sargento-Novandir"
   },
   {
-   "nome": "Thialu Guiotti",
+   "nome": "Thialu Raphael Guiotti Lustosa",
    "nome_curto": "Thialu Guiotti",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Avante",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "1",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Thialu-Guiotti"
   },
   {
-   "nome": "Tiao Peixoto",
+   "nome": "Sebastião Peixoto",
    "nome_curto": "Tiao Peixoto",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido da Social Democracia Brasileira (PSDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "25",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Tiao-Peixoto"
   },
   {
-   "nome": "Welton Lemos",
+   "nome": "Welton de Oliveira Lemos",
    "nome_curto": "Welton Lemos",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Novo",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "4",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Welton-Lemos"
   },
   {
-   "nome": "William Do Armazem Silva",
+   "nome": "William Tavares da Silva",
    "nome_curto": "William Do Armazem Silva",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Renovador Trabalhista Brasileiro (PRTB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "5",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/William-do-Armazem-Silva"
   },
   {
-   "nome": "Willian Veloso",
+   "nome": "Willian Veloso de Carvalho",
    "nome_curto": "Willian Veloso",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Liberal (PL)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "9",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Willian-Veloso"
   },
   {
-   "nome": "Zander",
+   "nome": "Zander Fábio Alves da Costa",
    "nome_curto": "Zander",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Podemos",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "24",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Zander"
   }
  ],
@@ -990,7 +990,9 @@
    ],
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Professor Edward"
+   ]
   },
   {
    "tipo": "Projeto de Lei",
@@ -4844,7 +4846,9 @@
    ],
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Professor Edward"
+   ]
   },
   {
    "tipo": "Projeto de Lei",
@@ -7659,7 +7663,9 @@
    ],
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Professor Edward"
+   ]
   },
   {
    "tipo": "Requerimento",
@@ -8467,7 +8473,9 @@
    ],
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Professor Edward"
+   ]
   },
   {
    "tipo": "Requerimento",
@@ -8484,7 +8492,9 @@
    ],
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Professor Edward"
+   ]
   },
   {
    "tipo": "Requerimento",
@@ -18746,7 +18756,9 @@
    ],
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Professor Edward"
+   ]
   },
   {
    "tipo": "Requerimento",
@@ -19054,7 +19066,9 @@
    ],
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Professor Edward"
+   ]
   },
   {
    "tipo": "Requerimento",
@@ -20388,7 +20402,9 @@
    ],
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Professor Edward"
+   ]
   },
   {
    "tipo": "Requerimento",
@@ -21861,7 +21877,9 @@
    ],
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Professor Edward"
+   ]
   },
   {
    "tipo": "Requerimento",
@@ -23369,7 +23387,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.006768.2025-53",
@@ -23385,7 +23405,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.006764.2025-75",
@@ -23469,7 +23491,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.006732.2025-70",
@@ -23560,7 +23584,7 @@
     "Jardim Balneário Meia Ponte"
    ],
    "autores": [
-    "Anselmo Pereira"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -23577,7 +23601,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.006701.2025-19",
@@ -23687,7 +23713,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006675.2025-29",
@@ -23761,7 +23789,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006654.2025-11",
@@ -23937,7 +23967,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.006565.2025-67",
@@ -24150,7 +24182,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006453.2025-14",
@@ -24507,7 +24541,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Anselmo Pereira"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -24546,7 +24580,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.006367.2025-01",
@@ -24764,7 +24800,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006322.2025-29",
@@ -24780,7 +24818,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006320.2025-30",
@@ -25298,7 +25338,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006220.2025-11",
@@ -25314,7 +25356,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006219.2025-89",
@@ -25402,7 +25446,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.006167.2025-41",
@@ -25472,7 +25518,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.006137.2025-34",
@@ -25523,7 +25571,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Cabo Senna"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -25806,7 +25854,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.006014.2025-01",
@@ -25984,7 +26034,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005980.2025-01",
@@ -26000,7 +26052,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005979.2025-79",
@@ -26016,7 +26070,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005976.2025-35",
@@ -26140,7 +26196,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005963.2025-66",
@@ -26189,7 +26247,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Dr Gustavo"
+    "Igor Franco"
    ]
   },
   {
@@ -26206,7 +26264,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005908.2025-76",
@@ -26240,7 +26300,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005895.2025-35",
@@ -26256,7 +26318,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005894.2025-91",
@@ -26272,7 +26336,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005883.2025-19",
@@ -26288,7 +26354,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005881.2025-11",
@@ -26304,7 +26372,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005880.2025-77",
@@ -26338,7 +26408,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005878.2025-06",
@@ -26372,7 +26444,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005872.2025-21",
@@ -26460,7 +26534,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005834.2025-78",
@@ -26494,7 +26570,9 @@
    "origem": "suap",
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005832.2025-89",
@@ -26528,7 +26606,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005830.2025-90",
@@ -26544,7 +26624,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005829.2025-65",
@@ -26864,7 +26946,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005780.2025-41",
@@ -27006,7 +27090,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005740.2025-07",
@@ -27077,7 +27163,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Igor Franco"
    ]
   },
   {
@@ -27130,7 +27216,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005721.2025-72",
@@ -27146,7 +27234,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005720.2025-28",
@@ -27720,7 +27810,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005594.2025-10",
@@ -27736,7 +27828,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005591.2025-78",
@@ -27877,7 +27971,9 @@
     "Jardim Novo Mundo",
     "Av. New York"
    ],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005578.2025-19",
@@ -27911,7 +28007,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005576.2025-20",
@@ -27927,7 +28025,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005575.2025-85",
@@ -27943,7 +28043,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005574.2025-31",
@@ -28117,7 +28219,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005526.2025-42",
@@ -28187,7 +28291,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005510.2025-30",
@@ -28605,7 +28711,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Igor Franco"
    ]
   },
   {
@@ -29131,7 +29237,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005319.2025-98",
@@ -29239,7 +29347,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005313.2025-11",
@@ -29255,7 +29365,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005273.2025-15",
@@ -29272,7 +29384,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Cabo Senna"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -29361,7 +29473,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005236.2025-07",
@@ -29643,7 +29757,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005200.2025-15",
@@ -30068,7 +30184,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -30085,7 +30201,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005104.2025-77",
@@ -30212,7 +30330,7 @@
     "Praça Interna Do Bosque Dos Buritis"
    ],
    "autores": [
-    "Professor Edward"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -30229,7 +30347,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005068.2025-41",
@@ -30245,7 +30365,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005067.2025-05",
@@ -30261,7 +30383,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005066.2025-52",
@@ -30363,7 +30487,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.005032.2025-68",
@@ -30578,7 +30704,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Bessa"
+    "Major Vitor Hugo"
    ]
   },
   {
@@ -30758,7 +30884,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004911.2025-72",
@@ -30774,7 +30902,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.004910.2025-28",
@@ -30808,7 +30938,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004908.2025-59",
@@ -31267,7 +31399,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004809.2025-77",
@@ -31464,7 +31598,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Dr Gustavo"
+    "Igor Franco"
    ]
   },
   {
@@ -31500,7 +31634,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -31518,7 +31652,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -31536,7 +31670,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -31554,7 +31688,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -31607,7 +31741,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004739.2025-57",
@@ -31641,7 +31777,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004736.2025-13",
@@ -31726,7 +31864,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -31743,7 +31881,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004718.2025-31",
@@ -31892,7 +32032,9 @@
     "Avenida Anhanguera",
     "Setor Central"
    ],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004621.2025-29",
@@ -31908,7 +32050,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004620.2025-84",
@@ -31924,7 +32068,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004597.2025-28",
@@ -32052,7 +32198,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004589.2025-81",
@@ -32068,7 +32216,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004588.2025-37",
@@ -32084,7 +32234,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004587.2025-92",
@@ -32100,7 +32252,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.004585.2025-01",
@@ -32116,7 +32270,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004584.2025-59",
@@ -32132,7 +32288,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.004579.2025-46",
@@ -32675,7 +32833,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004426.2025-07",
@@ -32709,7 +32869,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004424.2025-18",
@@ -33141,7 +33303,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004322.2025-94",
@@ -33285,7 +33449,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004310.2025-60",
@@ -33301,7 +33467,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004302.2025-13",
@@ -33423,7 +33591,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004218.2025-08",
@@ -33439,7 +33609,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004217.2025-55",
@@ -33455,7 +33627,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004216.2025-19",
@@ -33471,7 +33645,9 @@
    "origem": "suap",
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004167.2025-14",
@@ -33505,7 +33681,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004157.2025-71",
@@ -33539,7 +33717,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.004155.2025-81",
@@ -34170,7 +34350,7 @@
    "grupo": "pedidos_de_melhoria",
    "locais": [],
    "autores": [
-    "Cabo Senna"
+    "Major Vitor Hugo"
    ]
   },
   {
@@ -34500,7 +34680,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004067.2025-80",
@@ -34516,7 +34698,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004065.2025-91",
@@ -34568,7 +34752,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004062.2025-57",
@@ -34862,7 +35048,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.004005.2025-78",
@@ -34914,7 +35102,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.003929.2025-57",
@@ -34948,7 +35138,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.003927.2025-68",
@@ -35198,7 +35390,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.003798.2025-16",
@@ -35647,7 +35841,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Coronel Urzeda"
+    "Major Vitor Hugo"
    ]
   },
   {
@@ -35718,7 +35912,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.003728.2025-50",
@@ -35788,7 +35984,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.003724.2025-71",
@@ -35804,7 +36002,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.003723.2025-27",
@@ -36129,7 +36329,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Daniela Da Gilka"
+    "Doutora Rose Cruvinel"
    ]
   },
   {
@@ -36200,7 +36400,9 @@
    "origem": "suap",
    "grupo": "pedidos_de_melhoria",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.003625.2025-90",
@@ -36216,7 +36418,9 @@
    "origem": "suap",
    "grupo": "pedidos_de_melhoria",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.003612.2025-11",
@@ -36233,7 +36437,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Igor Franco"
    ]
   },
   {
@@ -36508,7 +36712,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.003577.2025-30",
@@ -36578,7 +36784,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003571.2025-62",
@@ -36648,7 +36856,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003566.2025-50",
@@ -36772,7 +36982,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.003532.2025-65",
@@ -36825,7 +37037,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Cabo Senna"
+    "Major Vitor Hugo"
    ]
   },
   {
@@ -36897,7 +37109,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -37114,7 +37326,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003426.2025-81",
@@ -37148,7 +37362,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003424.2025-92",
@@ -37182,7 +37398,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003422.2025-01",
@@ -37216,7 +37434,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003420.2025-12",
@@ -37232,7 +37452,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.003419.2025-80",
@@ -37248,7 +37470,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.003418.2025-35",
@@ -37302,7 +37526,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003415.2025-00",
@@ -37426,7 +37652,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.003343.2025-92",
@@ -37937,7 +38165,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.003229.2025-62",
@@ -38221,7 +38451,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.003195.2025-14",
@@ -38470,7 +38702,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Igor Franco"
    ]
   },
   {
@@ -38487,7 +38719,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003134.2025-49",
@@ -38750,7 +38984,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Igor Franco"
    ]
   },
   {
@@ -38768,7 +39002,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Igor Franco"
    ]
   },
   {
@@ -39384,7 +39618,9 @@
    "locais": [
     "Rua No Município De Goiânia E"
    ],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002950.2025-35",
@@ -39419,7 +39655,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Daniela Da Gilka"
+    "Major Vitor Hugo"
    ]
   },
   {
@@ -39454,7 +39690,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002930.2025-64",
@@ -39506,7 +39744,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002927.2025-41",
@@ -39576,7 +39816,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002923.2025-62",
@@ -39593,7 +39835,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Major Vitor Hugo"
    ]
   },
   {
@@ -39719,7 +39961,9 @@
     "Rua Jc-54",
     "Jardim Curitiba"
    ],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002905.2025-81",
@@ -39845,7 +40089,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002881.2025-60",
@@ -39861,7 +40107,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002875.2025-11",
@@ -40129,7 +40377,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002768.2025-84",
@@ -40235,7 +40485,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.002762.2025-15",
@@ -40360,7 +40612,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -40413,7 +40665,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.002749.2025-58",
@@ -40714,7 +40968,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Major Vitor Hugo"
    ]
   },
   {
@@ -40803,7 +41057,9 @@
    "origem": "suap",
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002631.2025-20",
@@ -40819,7 +41075,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002630.2025-85",
@@ -41013,7 +41271,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002555.2025-52",
@@ -41230,7 +41490,9 @@
     "Avenida Pl-3 José Luiz De Freitas",
     "Avenida Pl-3 Localizada No Setor Park"
    ],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002523.2025-57",
@@ -41246,7 +41508,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.002522.2025-11",
@@ -41890,7 +42154,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.002425.2025-10",
@@ -41906,7 +42172,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.002424.2025-75",
@@ -42118,7 +42386,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002393.2025-52",
@@ -42605,7 +42875,7 @@
    "grupo": "homenagens",
    "locais": [],
    "autores": [
-    "Coronel Urzeda"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -42761,7 +43031,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Bruno Diniz"
+    "Igor Franco"
    ]
   },
   {
@@ -43102,7 +43372,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002131.2025-98",
@@ -43136,7 +43408,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002124.2025-96",
@@ -43170,7 +43444,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.002116.2025-40",
@@ -43368,7 +43644,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.002091.2025-84",
@@ -43452,7 +43730,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.002025.2025-12",
@@ -43504,7 +43784,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002000.2025-19",
@@ -44070,7 +44352,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Anselmo Pereira"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -44247,7 +44529,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.001855.2025-14",
@@ -44407,7 +44691,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001845.2025-89",
@@ -44563,7 +44849,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001741.2025-74",
@@ -44579,7 +44867,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001740.2025-20",
@@ -44685,7 +44975,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.001709.2025-99",
@@ -44738,7 +45030,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Igor Franco"
    ]
   },
   {
@@ -44805,7 +45097,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001693.2025-14",
@@ -45038,7 +45332,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Anselmo Pereira"
+    "Igor Franco"
    ]
   },
   {
@@ -45229,7 +45523,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001543.2025-19",
@@ -45281,7 +45577,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.001532.2025-21",
@@ -45315,7 +45613,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.001530.2025-31",
@@ -45331,7 +45631,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.001529.2025-15",
@@ -45347,7 +45649,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001528.2025-62",
@@ -45399,7 +45703,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001525.2025-29",
@@ -45526,7 +45832,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.001485.2025-15",
@@ -45542,7 +45850,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.001478.2025-13",
@@ -45846,7 +46156,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001362.2025-84",
@@ -45862,7 +46174,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001361.2025-30",
@@ -46312,7 +46626,7 @@
    "grupo": "homenagens",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -46419,7 +46733,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.001250.2025-23",
@@ -46903,7 +47219,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001006.2025-61",
@@ -46995,7 +47313,7 @@
    "grupo": "homenagens",
    "locais": [],
    "autores": [
-    "Tiao Peixoto"
+    "Doutora Rose Cruvinel"
    ]
   },
   {
@@ -47194,7 +47512,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.000916.2025-26",
@@ -47957,7 +48277,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.000668.2025-13",
@@ -48279,7 +48601,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.000544.2025-38",
@@ -48331,7 +48655,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.000541.2025-02",
@@ -48365,7 +48691,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.000536.2025-91",
@@ -49015,7 +49343,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.000443.2025-67",
@@ -49138,7 +49468,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -49213,7 +49543,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006577.2026-72",
@@ -49335,7 +49667,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006543.2026-88",
@@ -49351,7 +49685,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006542.2026-33",
@@ -49385,7 +49721,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006540.2026-44",
@@ -49401,7 +49739,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006539.2026-10",
@@ -49417,7 +49757,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006538.2026-75",
@@ -49433,7 +49775,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006537.2026-21",
@@ -49467,7 +49811,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006535.2026-31",
@@ -49483,7 +49829,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006534.2026-97",
@@ -49499,7 +49847,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006533.2026-42",
@@ -49515,7 +49865,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006531.2026-53",
@@ -49550,7 +49902,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Professor Edward"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -49675,7 +50027,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006458.2026-10",
@@ -49992,7 +50346,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Cabo Senna"
+    "Doutora Rose Cruvinel"
    ]
   },
   {
@@ -50243,7 +50597,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Dr Amarildo"
+   ]
   },
   {
    "processo": "00000.006405.2026-07",
@@ -50259,7 +50615,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Dr Amarildo"
+   ]
   },
   {
    "processo": "00000.006404.2026-54",
@@ -50564,7 +50922,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006384.2026-11",
@@ -50722,7 +51082,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.006332.2026-45",
@@ -50756,7 +51118,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006321.2026-65",
@@ -50772,7 +51136,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006320.2026-11",
@@ -51308,7 +51674,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006226.2026-61",
@@ -51324,7 +51692,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006225.2026-17",
@@ -51362,7 +51732,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006223.2026-28",
@@ -51378,7 +51750,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006217.2026-71",
@@ -51429,7 +51803,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Dr Gustavo"
+    "Igor Franco"
    ]
   },
   {
@@ -51986,7 +52360,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006131.2026-48",
@@ -52002,7 +52378,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006130.2026-01",
@@ -52199,7 +52577,7 @@
    "grupo": "homenagens",
    "locais": [],
    "autores": [
-    "Tiao Peixoto"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -52217,7 +52595,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Tiao Peixoto"
+    "Igor Franco"
    ]
   },
   {
@@ -52268,7 +52646,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Dr Amarildo"
+   ]
   },
   {
    "processo": "00000.006097.2026-10",
@@ -52518,7 +52898,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006064.2026-61",
@@ -52534,7 +52916,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006063.2026-17",
@@ -52550,7 +52934,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.006062.2026-72",
@@ -52584,7 +52970,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.006056.2026-15",
@@ -52884,7 +53272,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006010.2026-04",
@@ -52900,7 +53290,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006009.2026-71",
@@ -52916,7 +53308,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006008.2026-27",
@@ -52932,7 +53326,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.006007.2026-82",
@@ -52984,7 +53380,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Dr Amarildo"
+   ]
   },
   {
    "processo": "00000.005996.2026-97",
@@ -53210,7 +53608,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005940.2026-32",
@@ -53226,7 +53626,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005939.2026-16",
@@ -53242,7 +53644,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005938.2026-63",
@@ -53258,7 +53662,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Dr Amarildo"
+   ]
   },
   {
    "processo": "00000.005937.2026-19",
@@ -53274,7 +53680,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Dr Amarildo"
+   ]
   },
   {
    "processo": "00000.005936.2026-74",
@@ -53542,7 +53950,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Dr Amarildo"
+   ]
   },
   {
    "processo": "00000.005899.2026-02",
@@ -53594,7 +54004,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005894.2026-71",
@@ -53790,7 +54202,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Dr Amarildo"
+   ]
   },
   {
    "processo": "00000.005880.2026-58",
@@ -54218,7 +54632,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005792.2026-56",
@@ -54360,7 +54776,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005754.2026-01",
@@ -54376,7 +54794,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Dr Amarildo"
+   ]
   },
   {
    "processo": "00000.005753.2026-59",
@@ -54392,7 +54812,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Dr Amarildo"
+   ]
   },
   {
    "processo": "00000.005752.2026-12",
@@ -54426,7 +54848,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Dr Amarildo"
+   ]
   },
   {
    "processo": "00000.005750.2026-15",
@@ -54460,7 +54884,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005748.2026-46",
@@ -55280,7 +55706,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005635.2026-41",
@@ -55333,7 +55761,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Tiao Peixoto"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -55476,7 +55904,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005595.2026-37",
@@ -55492,7 +55922,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005594.2026-92",
@@ -55508,7 +55940,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005593.2026-48",
@@ -55596,7 +56030,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005562.2026-97",
@@ -55612,7 +56048,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005560.2026-06",
@@ -55628,7 +56066,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005559.2026-73",
@@ -55644,7 +56084,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005558.2026-29",
@@ -55660,7 +56102,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.005557.2026-84",
@@ -57098,7 +57542,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Anselmo Pereira"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -57276,7 +57720,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Tiao Peixoto"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -57311,7 +57755,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005298.2026-91",
@@ -57327,7 +57773,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005295.2026-58",
@@ -57343,7 +57791,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005293.2026-69",
@@ -57359,7 +57809,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005285.2026-12",
@@ -58013,7 +58465,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005226.2026-44",
@@ -58172,7 +58626,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -58190,7 +58644,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -58782,7 +59236,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Dr Gustavo"
+    "Igor Franco"
    ]
   },
   {
@@ -58835,7 +59289,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005079.2026-11",
@@ -59029,7 +59485,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.005006.2026-11",
@@ -59082,7 +59540,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Anselmo Pereira"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -59456,7 +59914,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -60155,7 +60613,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -60172,7 +60630,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004652.2026-61",
@@ -60260,7 +60720,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.004647.2026-58",
@@ -60277,7 +60739,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -60402,7 +60864,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.004613.2026-63",
@@ -60480,7 +60944,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004519.2026-12",
@@ -60798,7 +61264,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004366.2026-03",
@@ -61132,7 +61600,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004247.2026-42",
@@ -61381,7 +61851,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.004129.2026-34",
@@ -61431,7 +61903,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.004082.2026-17",
@@ -61594,7 +62068,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.004059.2026-14",
@@ -62048,7 +62524,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -62101,7 +62577,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003788.2026-53",
@@ -62565,7 +63043,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.003644.2026-05",
@@ -62818,7 +63298,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003580.2026-34",
@@ -62834,7 +63316,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003579.2026-18",
@@ -62922,7 +63406,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003525.2026-44",
@@ -62938,7 +63424,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003523.2026-55",
@@ -63278,7 +63766,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003370.2026-46",
@@ -63295,7 +63785,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Dr Gustavo"
+    "Igor Franco"
    ]
   },
   {
@@ -63534,7 +64024,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.003333.2026-38",
@@ -63620,7 +64112,9 @@
    "origem": "suap",
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.003311.2026-78",
@@ -63655,7 +64149,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Coronel Urzeda"
+    "Doutora Rose Cruvinel"
    ]
   },
   {
@@ -63982,7 +64476,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Gcm Romario Policarpo"
+    "Doutora Rose Cruvinel"
    ]
   },
   {
@@ -63999,7 +64493,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.003221.2026-87",
@@ -64505,7 +65001,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.003060.2026-21",
@@ -64947,7 +65445,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002953.2026-50",
@@ -64963,7 +65463,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002952.2026-13",
@@ -64997,7 +65499,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002946.2026-58",
@@ -65341,7 +65845,9 @@
    "origem": "suap",
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002907.2026-51",
@@ -65394,7 +65900,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Tiao Peixoto"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -65411,7 +65917,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.002851.2026-34",
@@ -65517,7 +66025,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002837.2026-31",
@@ -65889,7 +66399,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002745.2026-51",
@@ -65905,7 +66417,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002744.2026-14",
@@ -65977,7 +66491,9 @@
    "locais": [
     "Praça Do Autista"
    ],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002694.2026-67",
@@ -66343,7 +66859,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002585.2026-40",
@@ -66969,7 +67487,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.002446.2026-16",
@@ -67431,7 +67951,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002354.2026-36",
@@ -67447,7 +67969,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002353.2026-91",
@@ -67857,7 +68381,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.002192.2026-36",
@@ -67873,7 +68399,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.002191.2026-91",
@@ -68055,7 +68583,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Cabo Senna"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -68072,7 +68600,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.002105.2026-41",
@@ -68211,7 +68741,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Cabo Senna"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -68264,7 +68794,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.001978.2026-36",
@@ -68515,7 +69047,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Cabo Senna"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -68605,7 +69137,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Anselmo Pereira"
+    "Doutora Rose Cruvinel"
    ]
   },
   {
@@ -68622,7 +69154,9 @@
    "origem": "suap",
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001898.2026-81",
@@ -68638,7 +69172,9 @@
    "origem": "suap",
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001897.2026-36",
@@ -68688,7 +69224,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.001875.2026-76",
@@ -68721,7 +69259,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Dr Gustavo"
+    "Doutora Rose Cruvinel"
    ]
   },
   {
@@ -68757,7 +69295,7 @@
    "grupo": "propostas_de_lei",
    "locais": [],
    "autores": [
-    "Luan Alves"
+    "Igor Franco"
    ]
   },
   {
@@ -68865,7 +69403,7 @@
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Igor Franco"
    ]
   },
   {
@@ -69008,7 +69546,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001801.2026-30",
@@ -69188,7 +69728,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.001715.2026-27",
@@ -69204,7 +69746,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Major Vitor Hugo"
+   ]
   },
   {
    "processo": "00000.001714.2026-82",
@@ -69278,7 +69822,9 @@
    "locais": [
     "Setor Bueno"
    ],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.001708.2026-25",
@@ -69312,7 +69858,9 @@
    "origem": "suap",
    "grupo": "perguntas_e_cobrancas",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001678.2026-57",
@@ -69780,7 +70328,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001627.2026-25",
@@ -69796,7 +70346,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001611.2026-12",
@@ -70296,7 +70848,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.001392.2026-71",
@@ -70439,7 +70993,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Pedro Azulao Jr"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -70727,7 +71281,7 @@
    "grupo": "homenagens",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Doutora Rose Cruvinel"
    ]
   },
   {
@@ -70925,7 +71479,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Aava Santiago"
+    "Fabricio Rosa"
    ]
   },
   {
@@ -70994,7 +71548,9 @@
    "origem": "suap",
    "grupo": "homenagens",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001238.2026-08",
@@ -71208,7 +71764,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001225.2026-21",
@@ -71224,7 +71782,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001224.2026-86",
@@ -71328,7 +71888,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.001149.2026-53",
@@ -71523,7 +72085,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Dr Gustavo"
+    "Igor Franco"
    ]
   },
   {
@@ -72032,7 +72594,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.000950.2026-81",
@@ -72048,7 +72612,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.000949.2026-57",
@@ -72064,7 +72630,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.000948.2026-11",
@@ -72080,7 +72648,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.000947.2026-68",
@@ -72250,7 +72820,7 @@
    "grupo": "outros",
    "locais": [],
    "autores": [
-    "Dr Gustavo"
+    "Igor Franco"
    ]
   },
   {
@@ -72575,7 +73145,9 @@
    "locais": [
     "Parque Municipal Flamboyant Como Patrimônio Cultural"
    ],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.000901.2026-49",
@@ -72591,7 +73163,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.000900.2026-02",
@@ -72627,7 +73201,9 @@
    "origem": "suap",
    "grupo": "propostas_de_lei",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Fabricio Rosa"
+   ]
   },
   {
    "processo": "00000.000896.2026-74",
@@ -73545,7 +74121,9 @@
    "origem": "suap",
    "grupo": "outros",
    "locais": [],
-   "autores": []
+   "autores": [
+    "Igor Franco"
+   ]
   },
   {
    "processo": "00000.000836.2026-51",
@@ -73956,10 +74534,6 @@
     20
    ],
    [
-    "EDWARD MADUREIRA",
-    9
-   ],
-   [
     "MESA DIRETORA",
     1
    ]
@@ -73974,20 +74548,8 @@
   },
   "apresentadas_autores_nao_casados": [
    [
-    "FABRICIO SILVA ROSA",
-    102
-   ],
-   [
     "PREFEITO DE GOIANIA",
     101
-   ],
-   [
-    "IGOR RECELLY FRANCO DE FREITAS",
-    86
-   ],
-   [
-    "VITOR HUGO DE ARAUJO ALMEIDA",
-    81
    ],
    [
     "NARA LUIZA DE OLIVEIRA",
@@ -73996,10 +74558,6 @@
    [
     "JOSE CARLOS RIBEIRO ISSY LEONARDO BARRETO DA SILVEIRA",
     12
-   ],
-   [
-    "AMARILDO PEREIRA FILHO",
-    8
    ],
    [
     "MESA DIRETORA",
@@ -74026,12 +74584,28 @@
     4
    ],
    [
-    "AMARILDO PEREIRA",
-    3
-   ],
-   [
     "WENYA DOS SANTOS CABRAL MARIANA NEVES FRANCA",
     2
+   ],
+   [
+    "CARLOS EDUARDO RECHE DIEGO FERREIRA FREITAS MARIA OLINA GOMES",
+    1
+   ],
+   [
+    "LUCILENE FERNANDES MARIA OLINA GOMES MILKA DE OLIVEIRA REZENDE",
+    1
+   ],
+   [
+    "DANILO BELO HONORIO",
+    1
+   ],
+   [
+    "PAULINHO GRAUS",
+    1
+   ],
+   [
+    "LEANDRO SENA",
+    1
    ]
   ]
  },
@@ -74043,12 +74617,12 @@
     "propostas_de_lei": 8,
     "perguntas_e_cobrancas": 6
    },
-   "total_apresentadas": 103,
+   "total_apresentadas": 75,
    "por_grupo_apresentadas": {
-    "outros": 43,
-    "propostas_de_lei": 48,
-    "homenagens": 6,
-    "perguntas_e_cobrancas": 6
+    "outros": 27,
+    "propostas_de_lei": 43,
+    "homenagens": 4,
+    "perguntas_e_cobrancas": 1
    }
   },
   "Anselmo Pereira": {
@@ -74059,13 +74633,13 @@
     "perguntas_e_cobrancas": 1,
     "outros": 2
    },
-   "total_apresentadas": 143,
+   "total_apresentadas": 136,
    "por_grupo_apresentadas": {
-    "outros": 31,
-    "homenagens": 46,
-    "propostas_de_lei": 63,
+    "outros": 29,
+    "homenagens": 45,
+    "propostas_de_lei": 60,
     "pedidos_de_melhoria": 1,
-    "perguntas_e_cobrancas": 2
+    "perguntas_e_cobrancas": 1
    }
   },
   "Bessa": {
@@ -74074,11 +74648,11 @@
     "propostas_de_lei": 8,
     "homenagens": 4
    },
-   "total_apresentadas": 63,
+   "total_apresentadas": 62,
    "por_grupo_apresentadas": {
     "homenagens": 17,
     "propostas_de_lei": 27,
-    "perguntas_e_cobrancas": 16,
+    "perguntas_e_cobrancas": 15,
     "outros": 2,
     "pedidos_de_melhoria": 1
    }
@@ -74088,12 +74662,12 @@
    "por_grupo": {
     "homenagens": 12
    },
-   "total_apresentadas": 15,
+   "total_apresentadas": 14,
    "por_grupo_apresentadas": {
     "homenagens": 6,
     "outros": 3,
     "propostas_de_lei": 4,
-    "perguntas_e_cobrancas": 2
+    "perguntas_e_cobrancas": 1
    }
   },
   "Cabo Senna": {
@@ -74101,13 +74675,13 @@
    "por_grupo": {
     "homenagens": 18
    },
-   "total_apresentadas": 38,
+   "total_apresentadas": 30,
    "por_grupo_apresentadas": {
-    "perguntas_e_cobrancas": 8,
     "outros": 21,
-    "pedidos_de_melhoria": 2,
     "homenagens": 3,
-    "propostas_de_lei": 4
+    "perguntas_e_cobrancas": 2,
+    "pedidos_de_melhoria": 1,
+    "propostas_de_lei": 3
    }
   },
   "Coronel Urzeda": {
@@ -74118,12 +74692,12 @@
     "outros": 1,
     "perguntas_e_cobrancas": 1
    },
-   "total_apresentadas": 130,
+   "total_apresentadas": 127,
    "por_grupo_apresentadas": {
     "outros": 34,
-    "propostas_de_lei": 70,
+    "propostas_de_lei": 68,
     "perguntas_e_cobrancas": 2,
-    "homenagens": 24
+    "homenagens": 23
    }
   },
   "Daniela Da Gilka": {
@@ -74134,10 +74708,10 @@
     "perguntas_e_cobrancas": 4,
     "pedidos_de_melhoria": 1
    },
-   "total_apresentadas": 140,
+   "total_apresentadas": 138,
    "por_grupo_apresentadas": {
-    "propostas_de_lei": 101,
-    "outros": 26,
+    "propostas_de_lei": 100,
+    "outros": 25,
     "homenagens": 13
    }
   },
@@ -74161,11 +74735,12 @@
     "propostas_de_lei": 3,
     "homenagens": 7
    },
-   "total_apresentadas": 31,
+   "total_apresentadas": 39,
    "por_grupo_apresentadas": {
-    "homenagens": 5,
-    "outros": 8,
-    "propostas_de_lei": 18
+    "homenagens": 7,
+    "outros": 9,
+    "propostas_de_lei": 21,
+    "perguntas_e_cobrancas": 2
    }
   },
   "Dr Amarildo": {
@@ -74175,8 +74750,12 @@
     "perguntas_e_cobrancas": 4,
     "pedidos_de_melhoria": 2
    },
-   "total_apresentadas": 0,
-   "por_grupo_apresentadas": {}
+   "total_apresentadas": 11,
+   "por_grupo_apresentadas": {
+    "outros": 5,
+    "propostas_de_lei": 4,
+    "homenagens": 2
+   }
   },
   "Dr Gustavo": {
    "total_em_pauta": 36,
@@ -74187,10 +74766,9 @@
     "pedidos_de_melhoria": 6,
     "outros": 2
    },
-   "total_apresentadas": 70,
+   "total_apresentadas": 62,
    "por_grupo_apresentadas": {
-    "outros": 27,
-    "perguntas_e_cobrancas": 2,
+    "outros": 21,
     "propostas_de_lei": 40,
     "homenagens": 1
    }
@@ -74203,8 +74781,13 @@
     "perguntas_e_cobrancas": 5,
     "outros": 3
    },
-   "total_apresentadas": 0,
-   "por_grupo_apresentadas": {}
+   "total_apresentadas": 137,
+   "por_grupo_apresentadas": {
+    "homenagens": 20,
+    "propostas_de_lei": 85,
+    "perguntas_e_cobrancas": 8,
+    "outros": 24
+   }
   },
   "Gcm Romario Policarpo": {
    "total_em_pauta": 16,
@@ -74212,10 +74795,10 @@
     "propostas_de_lei": 11,
     "homenagens": 5
    },
-   "total_apresentadas": 49,
+   "total_apresentadas": 48,
    "por_grupo_apresentadas": {
     "homenagens": 14,
-    "propostas_de_lei": 22,
+    "propostas_de_lei": 21,
     "perguntas_e_cobrancas": 1,
     "outros": 12
    }
@@ -74277,8 +74860,13 @@
     "outros": 12,
     "pedidos_de_melhoria": 2
    },
-   "total_apresentadas": 0,
-   "por_grupo_apresentadas": {}
+   "total_apresentadas": 105,
+   "por_grupo_apresentadas": {
+    "propostas_de_lei": 52,
+    "homenagens": 18,
+    "perguntas_e_cobrancas": 10,
+    "outros": 25
+   }
   },
   "Isaias Ribeiro": {
    "total_em_pauta": 20,
@@ -74357,10 +74945,10 @@
     "homenagens": 25,
     "perguntas_e_cobrancas": 2
    },
-   "total_apresentadas": 89,
+   "total_apresentadas": 88,
    "por_grupo_apresentadas": {
     "homenagens": 17,
-    "propostas_de_lei": 52,
+    "propostas_de_lei": 51,
     "outros": 18,
     "perguntas_e_cobrancas": 1,
     "pedidos_de_melhoria": 1
@@ -74400,8 +74988,14 @@
     "perguntas_e_cobrancas": 1,
     "outros": 2
    },
-   "total_apresentadas": 0,
-   "por_grupo_apresentadas": {}
+   "total_apresentadas": 88,
+   "por_grupo_apresentadas": {
+    "homenagens": 20,
+    "propostas_de_lei": 41,
+    "outros": 20,
+    "perguntas_e_cobrancas": 4,
+    "pedidos_de_melhoria": 3
+   }
   },
   "Markim Goya": {
    "total_em_pauta": 11,
@@ -74471,22 +75065,27 @@
   "Pedro Azulao Jr": {
    "total_em_pauta": 0,
    "por_grupo": {},
-   "total_apresentadas": 8,
+   "total_apresentadas": 7,
    "por_grupo_apresentadas": {
     "homenagens": 1,
-    "outros": 5,
+    "outros": 4,
     "propostas_de_lei": 2
    }
   },
   "Professor Edward": {
-   "total_em_pauta": 0,
-   "por_grupo": {},
-   "total_apresentadas": 50,
+   "total_em_pauta": 9,
+   "por_grupo": {
+    "propostas_de_lei": 2,
+    "perguntas_e_cobrancas": 5,
+    "homenagens": 1,
+    "outros": 1
+   },
+   "total_apresentadas": 48,
    "por_grupo_apresentadas": {
-    "outros": 24,
+    "outros": 23,
     "propostas_de_lei": 22,
     "pedidos_de_melhoria": 1,
-    "homenagens": 3
+    "homenagens": 2
    }
   },
   "Professora Ludmylla": {
@@ -74579,12 +75178,12 @@
     "outros": 12,
     "perguntas_e_cobrancas": 6
    },
-   "total_apresentadas": 489,
+   "total_apresentadas": 483,
    "por_grupo_apresentadas": {
-    "propostas_de_lei": 355,
-    "homenagens": 28,
+    "propostas_de_lei": 352,
+    "homenagens": 26,
     "perguntas_e_cobrancas": 9,
-    "outros": 94,
+    "outros": 93,
     "pedidos_de_melhoria": 3
    }
   },
@@ -74676,5 +75275,106 @@
    ]
   }
  ],
- "frequencia_pdfs": []
+ "frequencia_pdfs": [
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASMSABRIL.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASMSDEFEVEREIRO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASMSDEJUNHO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMARO_.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMSJULHO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMSNOVEMBRO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMSOUTUBRO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMSSETEMBRO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/copy4_of_RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMSAGOSTO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/copy_of_RELATRIODEPROJETOSEFREQUNCIASMSMAIO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS03_compressed.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS04.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS07.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS08.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS09.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS10.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS11.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMS06.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/copy5_of_RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS02_compressed.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/copy_of_RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMS05.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  }
+ ]
 }
