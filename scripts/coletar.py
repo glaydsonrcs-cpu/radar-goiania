@@ -87,9 +87,11 @@ def coletar_vereadores():
                        re.findall(r'href="([^"]+)"', pagina.decode("utf-8", "ignore"))))
     fichas = [l for l in links if "/institucional/parlamentares/" in l
               and "anteriores" not in l and "20-Legislatura" not in l]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=PARALELO) as ex:
+        brutos = list(ex.map(lambda u: baixar(u, timeout=90), fichas))
     vereadores = []
-    for url in fichas:
-        bruto = baixar(url)
+    for url, bruto in zip(fichas, brutos):
         if not bruto: continue
         t = texto_html(bruto)
         nome = re.search(r"Nome:\s*(.+?)\s+Partido", t)
@@ -322,15 +324,21 @@ def bundle_suap():
     bundle.write_bytes(Path(sistema).read_bytes() + pem.read_bytes())
     _bundle_suap = str(bundle); return _bundle_suap
 
-def baixar_suap(url, tentativas=3):
+def baixar_suap(url, tentativas=6):
+    """Baixa uma página da consulta validando o conteúdo: o SUAP às vezes
+    devolve página de erro/limite sem o total (visto em 25/12/2026, p.36 de
+    2025) — isso conta como falha e tenta de novo com espera crescente."""
     bundle = bundle_suap()
     if not bundle: return None
     for tentativa in range(tentativas):
         r = subprocess.run(["curl", "-sL", "--compressed", "--max-time", "60",
                             "--cacert", bundle, "-A", UA, url], capture_output=True)
-        time.sleep(1.0)  # 1 requisição por segundo, como anunciado no User-Agent
-        if r.returncode == 0 and r.stdout: return r.stdout
-        if tentativa < tentativas - 1: time.sleep(3 * (tentativa + 1))
+        time.sleep(1.2)  # ritmo educado, ~1 requisição por segundo
+        if r.returncode == 0 and b"Total de" in r.stdout: return r.stdout
+        espera = 10 * (tentativa + 1)
+        log(f"SUAP: resposta inválida (rc={r.returncode}, {len(r.stdout)} bytes), "
+            f"tentativa {tentativa + 1}/{tentativas}; esperando {espera}s")
+        if tentativa < tentativas - 1: time.sleep(espera)
     return None
 
 RE_SUAP_ITEM = re.compile(
