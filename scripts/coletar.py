@@ -267,7 +267,15 @@ def casar_autores(propostas, vereadores):
                 "PROF LUDMYLA": "Professora Ludmylla", "WILLIAN DO ARMAZEM": "William Do Armazem Silva",
                 "THIALU GIOTTI": "Thialu Guiotti", "HEYLE LEAO": "Heyler Leao",
                 "MAJOR VICTOR HUGO": "Major Vitor Hugo", "WIILIAN VELOSO": "Willian Veloso",
-                "TIAO PEIOXOTO": "Tiao Peixoto"}
+                "TIAO PEIOXOTO": "Tiao Peixoto",
+                # nomes completos como aparecem no campo Interessados do SUAP
+                "FABRICIO SILVA ROSA": "Fabricio Rosa",
+                "IGOR RECELLY FRANCO DE FREITAS": "Igor Franco",
+                "VITOR HUGO DE ARAUJO ALMEIDA": "Major Vitor Hugo",
+                "AMARILDO PEREIRA FILHO": "Dr Amarildo",
+                "AMARILDO PEREIRA": "Dr Amarildo",
+                "EDWARD MADUREIRA": "Professor Edward",
+                "ROSE CRUVINEL": "Doutora Rose Cruvinel"}
     for v in vereadores:
         por_norm[norm(v["nome_curto"])] = v["nome_curto"]
         por_norm[norm(v["nome"])] = v["nome_curto"]
