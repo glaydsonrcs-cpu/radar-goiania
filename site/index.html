@@ -58,7 +58,7 @@ const esc = s => (s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&
 const norm = s => (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 document.getElementById("gerado").textContent =
   "Dados coletados em " + new Date(D.gerado_em).toLocaleString("pt-BR") +
-  " das pautas oficiais de sessões (2025–2026) e da página oficial de parlamentares.";
+  " do SUAP (processos legislativos), das pautas oficiais de sessões (2025–2026) e da página oficial de parlamentares.";
 
 function itemHTML(p){
   return `<div class="item">
@@ -70,21 +70,33 @@ function itemHTML(p){
   </div>`;
 }
 
+function itemApresentadaHTML(p){
+  return `<div class="item">
+    <div><b>${esc(p.tipo)}${p.numero ? " nº " + p.numero + "/" + p.ano : ""}</b> — criado em ${esc(p.criacao)}</div>
+    <div>${esc(p.assunto)}</div>
+    <div class="meta">Autor(es) no SUAP: ${esc(p.autoria_bruta)} · processo ${esc(p.processo)} ·
+      <a href="${p.fonte}" target="_blank" rel="noopener">ver processo completo no SUAP</a></div>
+  </div>`;
+}
+
 function telaVereadores(){
   const cards = D.vereadores.map(v => {
     const r = D.por_vereador[v.nome_curto] || {total_em_pauta:0, por_grupo:{}};
-    const g = r.por_grupo;
+    const g = r.por_grupo_apresentadas || {};
     return `<div class="card">
       <a class="nome" href="#vereador/${encodeURIComponent(v.nome_curto)}">${esc(v.nome_curto)}</a>
       <span class="tag">${esc(v.partido)}</span>
       <div class="nums">
-        <span><b>${r.total_em_pauta}</b> propostas em pauta</span>
+        <span><b>${r.total_apresentadas||0}</b> apresentadas (SUAP)</span>
+        <span><b>${g.propostas_de_lei||0}</b> propostas de lei</span>
+        <span><b>${g.homenagens||0}</b> homenagens</span>
         <span><b>${g.pedidos_de_melhoria||0}</b> melhoria</span>
         <span><b>${g.perguntas_e_cobrancas||0}</b> cobranças</span>
-        <span><b>${g.homenagens||0}</b> homenagens</span>
-        <span><b>${g.propostas_de_lei||0}</b> propostas de lei</span>
+        <span><b>${r.total_em_pauta}</b> em pauta</span>
       </div>
-      <div class="fonte">Fonte dos números: pautas oficiais de sessões 2025–2026
+      <div class="fonte">Fontes: SUAP, consulta pública de processos legislativos
+        (<a href="${D.fontes.suap}" target="_blank" rel="noopener">consulta oficial</a>) e
+        pautas oficiais de sessões 2025–2026
         (<a href="${D.fontes.pautas}" target="_blank" rel="noopener">página oficial</a>).
         Ficha: <a href="${v.fonte}" target="_blank" rel="noopener">página oficial do parlamentar</a>.</div>
     </div>`;
@@ -98,6 +110,15 @@ function telaVereador(nome){
   const v = D.vereadores.find(x => x.nome_curto === nome);
   if(!v) return "<p>Vereador não encontrado.</p>";
   const minhas = D.propostas.filter(p => p.autores.includes(nome));
+  const apresentadas = (D.apresentadas||[]).filter(p => p.autores.includes(nome));
+  const gruposAp = Object.keys(GRUPOS).map(g => {
+    const itens = apresentadas.filter(p => p.grupo === g)
+      .sort((a,b) => b.criacao.split("/").reverse().join("").localeCompare(a.criacao.split("/").reverse().join("")));
+    return `<details ${g==="propostas_de_lei"?"open":""}>
+      <summary>${GRUPOS[g]} (${itens.length})</summary>
+      ${itens.length ? itens.map(itemApresentadaHTML).join("") : "<p>Nenhum item neste grupo no SUAP.</p>"}
+    </details>`;
+  }).join("");
   const grupos = Object.keys(GRUPOS).map(g => {
     const itens = minhas.filter(p => p.grupo === g)
       .sort((a,b) => b.criacao.split("/").reverse().join("") .localeCompare(a.criacao.split("/").reverse().join("")));
@@ -111,11 +132,15 @@ function telaVereador(nome){
     <p>${esc(v.nome)}${v.gabinete ? " · Gabinete " + esc(v.gabinete) : ""}
     ${v.email_publico ? ` · <a href="mailto:${esc(v.email_publico)}">${esc(v.email_publico)}</a> (contato público)` : ""}
     · <a href="${v.fonte}" target="_blank" rel="noopener">ficha oficial</a></p>
-    <p><b>${minhas.length}</b> propostas de autoria dele(a) entraram em pauta em 2025–2026.
+    <p><b>${apresentadas.length}</b> processos legislativos apresentados no SUAP e
+    <b>${minhas.length}</b> propostas em pauta de sessão, em 2025–2026.
     Presença nas sessões: a Câmara publica em PDF escaneado, sem texto —
     <a href="${D.fontes.frequencia}" target="_blank" rel="noopener">veja o relatório oficial de frequência</a>
     (a gente não inventa número que não dá pra ler da fonte).
     Votações nominais: sem fonte oficial estruturada encontrada, por isso não mostramos.</p>
+    <h3>Apresentadas no SUAP (${apresentadas.length})</h3>
+    ${gruposAp}
+    <h3>Em pauta de sessão (${minhas.length})</h3>
     ${grupos}`;
 }
 
@@ -124,16 +149,21 @@ function telaBairro(termo){
   let resultado = "";
   if(termo.trim().length >= 3){
     const t = norm(termo);
+    const achadosAp = (D.apresentadas||[]).filter(p =>
+      norm(p.assunto + " " + (p.locais||[]).join(" ")).includes(t));
     const achados = D.propostas.filter(p =>
       norm(p.ementa + " " + p.assunto + " " + (p.locais||[]).join(" ")).includes(t));
-    resultado = `<p><b>${achados.length}</b> proposta(s) em pauta citam “${esc(termo)}”:</p>` +
+    resultado = `<p><b>${achadosAp.length}</b> apresentada(s) no SUAP e <b>${achados.length}</b> em pauta citam “${esc(termo)}”:</p>` +
+      achadosAp.slice(0,200).map(p => `<div class="card">
+        <div class="meta">${esc(p.autores.join(", ") || p.autoria_bruta)} · ${GRUPOS[p.grupo]} · SUAP</div>
+        ${itemApresentadaHTML(p)}</div>`).join("") +
       achados.slice(0,200).map(p => `<div class="card">
-        <div class="meta">${esc(p.autores.join(", ") || p.autoria_bruta)} · ${GRUPOS[p.grupo]}</div>
+        <div class="meta">${esc(p.autores.join(", ") || p.autoria_bruta)} · ${GRUPOS[p.grupo]} · pauta</div>
         ${itemHTML(p)}</div>`).join("") +
       (achados.length > 200 ? "<p>Mostrando as 200 primeiras. Refine a busca.</p>" : "");
   }
   return `<h2>Buscar por bairro ou rua</h2>
-    <p>Digite o nome do bairro ou da rua e veja tudo o que foi pedido para lá nas pautas de 2025–2026, e por quem.</p>
+    <p>Digite o nome do bairro ou da rua e veja tudo o que foi apresentado no SUAP e pautado em sessão em 2025–2026, e por quem.</p>
     <input type="search" id="busca" placeholder="Ex.: Jardim América, Rua 74, Setor Bueno…" value="${esc(termo)}">
     <div id="resultado">${resultado}</div>`;
 }
@@ -156,7 +186,12 @@ function telaComoConferimos(){
   return `<h2>Como conferimos</h2>
   <h3>De onde vêm os números</h3>
   <ul>
-    <li><b>Propostas:</b> pautas oficiais de sessões em PDF
+    <li><b>Apresentadas:</b> consulta pública de processos do SUAP
+      (<a href="${D.fontes.suap}" target="_blank" rel="noopener">consulta oficial</a>),
+      classificação Processo Legislativo, 2025–2026: ${r.apresentadas_total||0} processos públicos coletados.
+      Processo restrito não tem assunto público e fica fora. O servidor do SUAP não envia a cadeia
+      completa do certificado; nosso coletor valida o TLS com a intermediária oficial indicada no próprio certificado.</li>
+    <li><b>Em pauta:</b> pautas oficiais de sessões em PDF
       (<a href="${D.fontes.pautas}" target="_blank" rel="noopener">página oficial</a>).
       Lemos ${r.pautas_lidas} pautas de 2025–2026 e achamos ${r.propostas_unicas} propostas únicas
       (a mesma proposta aparece em várias pautas; contamos uma vez só, por tipo+número+ano).</li>
@@ -166,7 +201,7 @@ function telaComoConferimos(){
   </ul>
   <h3>O que NÃO mostramos (e por quê)</h3>
   <ul>
-    <li><b>Total de propostas apresentadas:</b> pauta só mostra o que entrou em sessão. Quem apresentou e não pautou não aparece aqui — por isso o número se chama “propostas em pauta”.</li>
+    <li><b>Requerimentos de bairro:</b> pedidos de melhoria costumam tramitar como indicação/ofício e podem não virar processo legislativo no SUAP nem entrar em pauta; os dois números não capturam esse canal.</li>
     <li><b>Presença:</b> os relatórios mensais de frequência são PDFs escaneados, sem camada de texto
       (<a href="${D.fontes.frequencia}" target="_blank" rel="noopener">página oficial</a>). Sem leitura confiável, não publicamos número.</li>
     <li><b>Votações nominais:</b> não encontramos fonte oficial estruturada. Não inventamos.</li>
