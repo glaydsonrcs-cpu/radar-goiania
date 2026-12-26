@@ -38,7 +38,7 @@ URL_SUAP = "https://suap.camaragyn.go.gov.br/camara/consulta_publica/?classifica
 
 def log(*a): print(*a, flush=True)
 
-def baixar(url, destino=None, timeout=60, tentativas=3):
+def baixar(url, destino=None, timeout=60, tentativas=5):
     """Baixa com curl (respeita proxy do ambiente). Retorna bytes ou None.
 
     O servidor da Câmara às vezes responde devagar e a requisição volta
@@ -53,7 +53,7 @@ def baixar(url, destino=None, timeout=60, tentativas=3):
             if destino.exists() and destino.stat().st_size > 0: return destino
         elif r.returncode == 0 and r.stdout:
             return r.stdout
-        if tentativa < tentativas - 1: time.sleep(3 * (tentativa + 1))
+        if tentativa < tentativas - 1: time.sleep(5 * (tentativa + 1))
     return None
 
 def texto_html(b):
@@ -82,7 +82,19 @@ def tentar_suap():
 # ---------------------------------------------------------------- vereadores
 def coletar_vereadores():
     pagina = baixar(URL_PARLAMENTARES)
-    if not pagina: raise SystemExit("Página de parlamentares não baixou.")
+    if not pagina:
+        # Site da Câmara fora do ar (visto em 26/12/2026): reaproveita as
+        # fichas da última coleta boa em vez de derrubar a rodada inteira.
+        # Vereador muda raramente; SUAP e pautas seguem frescos e a
+        # validação continua valendo para o resto.
+        anterior = DATA / "data.json"
+        if anterior.exists():
+            vs = json.loads(anterior.read_text()).get("vereadores", [])
+            if vs:
+                log(f"AVISO: página de parlamentares não baixou; "
+                    f"reaproveitando {len(vs)} fichas da coleta anterior")
+                return vs
+        raise SystemExit("Página de parlamentares não baixou e não há coleta anterior.")
     links = sorted(set(html.unescape(l) for l in
                        re.findall(r'href="([^"]+)"', pagina.decode("utf-8", "ignore"))))
     fichas = [l for l in links if "/institucional/parlamentares/" in l
