@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T18:03:22.591489+00:00",
+ "gerado_em": "2026-12-27T13:01:43.555423+00:00",
  "fonte_suap": {
   "url": "https://suap.camaragyn.go.gov.br/camara/consulta_publica/",
   "respondeu": true,
@@ -29,11 +29,11 @@
  "aviso_escopo": "Dois números diferentes, não confunda: “apresentadas” = processos legislativos públicos registrados no SUAP (sistema oficial da Câmara) de 2025 a 2026; “em pauta” = itens que entraram em pauta de sessão (PDFs oficiais). Processo restrito no SUAP não tem assunto público e não entra na conta. Votações nominais: sem fonte oficial estruturada — não exibidas. Presença: PDFs escaneados — números não extraídos, só o link oficial.",
  "vereadores": [
   {
-   "nome": "Aava Santiago Aguiar",
+   "nome": "Aava Santiago",
    "nome_curto": "Aava Santiago",
-   "partido": "Partido Socialista Brasileiro (PSB)",
-   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
-   "gabinete": "19",
+   "partido": "não informado na ficha",
+   "email_publico": null,
+   "gabinete": null,
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Aava-Santiago"
   },
   {
@@ -69,11 +69,11 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Cabo-Senna"
   },
   {
-   "nome": "Wellington de Urzêda Mota",
+   "nome": "Coronel Urzeda",
    "nome_curto": "Coronel Urzeda",
-   "partido": "Partido Liberal (PL)",
-   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
-   "gabinete": "22",
+   "partido": "não informado na ficha",
+   "email_publico": null,
+   "gabinete": null,
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Coronel-Urzeda"
   },
   {
@@ -101,11 +101,11 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Doutora-Rose-Cruvinel"
   },
   {
-   "nome": "Dr Amarildo",
+   "nome": "Amarildo Pereira Filho",
    "nome_curto": "Dr Amarildo",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "sem informação",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "9",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Dr-Amarildo"
   },
   {
@@ -245,11 +245,11 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Markim-Goya"
   },
   {
-   "nome": "Marlon",
+   "nome": "Marlon dos Santos Teixeira",
    "nome_curto": "Marlon",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Democrático Trabalhista (PDT)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "28",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Marlon"
   },
   {
@@ -263,17 +263,17 @@
   {
    "nome": "Olavo Pires",
    "nome_curto": "Olavo Pires",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Renovador Trabalhista Brasileiro (PRTB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "2",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Olavo-Pires"
   },
   {
-   "nome": "Oseias Varao",
+   "nome": "Oséias Mendes Pereira Varão",
    "nome_curto": "Oseias Varao",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Liberal (PL)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "3",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Oseias-Varao"
   },
   {
@@ -357,27 +357,27 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Welton-Lemos"
   },
   {
-   "nome": "William Do Armazem Silva",
+   "nome": "William Tavares da Silva",
    "nome_curto": "William Do Armazem Silva",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Renovador Trabalhista Brasileiro (PRTB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "5",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/William-do-Armazem-Silva"
   },
   {
-   "nome": "Willian Veloso",
+   "nome": "Willian Veloso de Carvalho",
    "nome_curto": "Willian Veloso",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Liberal (PL)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "9",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Willian-Veloso"
   },
   {
-   "nome": "Zander",
+   "nome": "Zander Fábio Alves da Costa",
    "nome_curto": "Zander",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Podemos",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "24",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Zander"
   }
  ],
