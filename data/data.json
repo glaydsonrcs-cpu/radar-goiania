@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T16:03:17.715588+00:00",
+ "gerado_em": "2026-12-29T14:53:34.768205+00:00",
  "fonte_suap": {
   "url": "https://suap.camaragyn.go.gov.br/camara/consulta_publica/",
   "respondeu": true,
@@ -101,11 +101,11 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Doutora-Rose-Cruvinel"
   },
   {
-   "nome": "Dr Amarildo",
+   "nome": "Amarildo Pereira Filho",
    "nome_curto": "Dr Amarildo",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "sem informação",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "9",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Dr-Amarildo"
   },
   {
@@ -245,27 +245,27 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Markim-Goya"
   },
   {
-   "nome": "Marlon",
+   "nome": "Marlon dos Santos Teixeira",
    "nome_curto": "Marlon",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Democrático Trabalhista (PDT)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "28",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Marlon"
   },
   {
-   "nome": "Michel Magul",
+   "nome": "Michel Afif Magul",
    "nome_curto": "Michel Magul",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido da Social Democracia Brasileira (PSDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "25",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Michel-Magul"
   },
   {
    "nome": "Olavo Pires",
    "nome_curto": "Olavo Pires",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Renovador Trabalhista Brasileiro (PRTB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "2",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Olavo-Pires"
   },
   {
@@ -293,19 +293,19 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Professor-Edward"
   },
   {
-   "nome": "Professora Ludmylla",
+   "nome": "Ludmylla da Silva Morais",
    "nome_curto": "Professora Ludmylla",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido dos Trabalhadores (PT)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "31",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Professora-Ludmylla"
   },
   {
    "nome": "Rodrigo Rizzo",
    "nome_curto": "Rodrigo Rizzo",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido da Social Democracia Brasileira (PSDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "25",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Rodrigo-Rizzo"
   },
   {
@@ -373,11 +373,11 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Willian-Veloso"
   },
   {
-   "nome": "Zander",
+   "nome": "Zander Fábio Alves da Costa",
    "nome_curto": "Zander",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Podemos",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "24",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Zander"
   }
  ],
@@ -30572,7 +30572,7 @@
    "ano": 2025,
    "criacao": "18/09/2025",
    "autoria_bruta": "Denício Trindade",
-   "setor_atual": "CCJR",
+   "setor_atual": "GThialuGuiotti",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/5802ddb6-1a73-4a38-8813-7dd1933a7c0a/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -31754,7 +31754,7 @@
    "ano": 2025,
    "criacao": "09/09/2025",
    "autoria_bruta": "CORONEL URZEDA",
-   "setor_atual": "CECT",
+   "setor_atual": "CDCA",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/79cab9ed-f005-423c-b381-21f748b4bd83/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -34693,7 +34693,7 @@
    "ano": 2025,
    "criacao": "12/08/2025",
    "autoria_bruta": "Fabrício Silva Rosa",
-   "setor_atual": "GMarkimGoya",
+   "setor_atual": "CDCA",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/d779f86b-6628-4bf8-b756-227c5a280fc7/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -36707,7 +36707,7 @@
    "ano": 2025,
    "criacao": "02/07/2025",
    "autoria_bruta": "Igor Recelly Franco de Freitas",
-   "setor_atual": "NLEG",
+   "setor_atual": "PROC",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/febdb96a-be19-4dd6-a142-e66c66e42f00/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -37858,7 +37858,7 @@
    "ano": 2025,
    "criacao": "17/06/2025",
    "autoria_bruta": "DANIELA DA GILKA",
-   "setor_atual": "CCJR",
+   "setor_atual": "GThialuGuiotti",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/1b17b027-df4a-450c-b452-7754382a23f1/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -39426,7 +39426,7 @@
    "ano": 2025,
    "criacao": "27/05/2025",
    "autoria_bruta": "CORONEL URZEDA",
-   "setor_atual": "GRonilsonReis",
+   "setor_atual": "CDCA",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/3dcd1dea-1441-4e26-a9a7-ae81052821e8/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -40372,7 +40372,7 @@
    "ano": 2025,
    "criacao": "13/05/2025",
    "autoria_bruta": "Igor Recelly Franco de Freitas",
-   "setor_atual": "CCJR",
+   "setor_atual": "GThialuGuiotti",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/494bb39d-69dd-4c98-9ce8-e9788d63f773/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -41503,7 +41503,7 @@
    "ano": 2025,
    "criacao": "29/04/2025",
    "autoria_bruta": "VITOR HUGO DE ARAUJO ALMEIDA",
-   "setor_atual": "CCJR",
+   "setor_atual": "GThialuGuiotti",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/98ca9bae-2f76-4fab-8df7-73a0bbbfaaf1/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -45218,7 +45218,7 @@
    "ano": 2025,
    "criacao": "18/03/2025",
    "autoria_bruta": "CORONEL URZEDA",
-   "setor_atual": "NLEG",
+   "setor_atual": "PROC",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/8608b63f-ce10-4577-b3b6-d5196b188bc5/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -49570,7 +49570,7 @@
    "ano": 2026,
    "criacao": "23/12/2026",
    "autoria_bruta": "WILLIAN VELOSO",
-   "setor_atual": "GDOC",
+   "setor_atual": "DLEG",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/bcbd3950-bd41-4ea0-9f11-26699d0dcf1f/",
    "origem": "suap",
    "grupo": "homenagens",
@@ -49592,7 +49592,7 @@
    "ano": 2026,
    "criacao": "23/12/2026",
    "autoria_bruta": "CORONEL URZEDA",
-   "setor_atual": "GDOC",
+   "setor_atual": "DLEG",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/f4764841-a579-4361-a1bc-5e9829039492/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -49628,7 +49628,7 @@
    "ano": 2026,
    "criacao": "23/12/2026",
    "autoria_bruta": "Igor Recelly Franco de Freitas",
-   "setor_atual": "GDOC",
+   "setor_atual": "DLEG",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/4ddf6c0f-05a0-487c-be89-d40eeca3f2e0/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -49682,7 +49682,7 @@
    "ano": 2026,
    "criacao": "23/12/2026",
    "autoria_bruta": "LEONARDO BARRETO DA SILVEIRA",
-   "setor_atual": "PRES",
+   "setor_atual": "DLEG",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/9bf409de-ad24-4676-a018-5826ee79a797/",
    "origem": "suap",
    "grupo": "outros",
@@ -56061,7 +56061,7 @@
    "ano": 2026,
    "criacao": "11/11/2026",
    "autoria_bruta": "JUAREZ LOPES",
-   "setor_atual": "NLEG",
+   "setor_atual": "PROC",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/3968bee7-a771-42ba-af6c-cd4d05096bed/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -56311,7 +56311,7 @@
    "ano": 2026,
    "criacao": "10/11/2026",
    "autoria_bruta": "HEYLER LEÃO",
-   "setor_atual": "NLEG",
+   "setor_atual": "PROC",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/5f953efb-5b75-40a7-ae08-acafd4d3e59a/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -57608,7 +57608,7 @@
    "ano": 2026,
    "criacao": "03/11/2026",
    "autoria_bruta": "Tião Peixoto, ANSELMO PEREIRA",
-   "setor_atual": "NLEG",
+   "setor_atual": "PROC",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/2ec686ee-93d8-4e24-b044-947326e05943/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -57732,7 +57732,7 @@
    "ano": 2026,
    "criacao": "29/10/2026",
    "autoria_bruta": "Tião Peixoto, ANSELMO PEREIRA",
-   "setor_atual": "NLEG",
+   "setor_atual": "PROC",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/ac3895ab-4bc5-49d3-8c8b-967eda075ba6/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -58818,7 +58818,7 @@
    "ano": 2026,
    "criacao": "23/10/2026",
    "autoria_bruta": "DANIELA DA GILKA",
-   "setor_atual": "NLEG",
+   "setor_atual": "PROC",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/2eedd1c4-a831-41be-a65c-a0e48d5e3c1c/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -60895,7 +60895,7 @@
    "ano": 2026,
    "criacao": "16/09/2026",
    "autoria_bruta": "OLAVO PIRES, Tião Peixoto",
-   "setor_atual": "GIsaiasRibeiro",
+   "setor_atual": "CDCA",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/d2287ce6-9aa6-47d3-bc9d-9db24c3e5113/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -62822,7 +62822,7 @@
    "ano": 2026,
    "criacao": "14/07/2026",
    "autoria_bruta": "Tião Peixoto",
-   "setor_atual": "NLEG",
+   "setor_atual": "PROC",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/b636d842-f3fb-4238-a028-d6d3d7ba60ef/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -64790,7 +64790,7 @@
    "ano": 2026,
    "criacao": "18/06/2026",
    "autoria_bruta": "LEIA KLEBIA",
-   "setor_atual": "CCJR",
+   "setor_atual": "GThialuGuiotti",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/4056656a-c06f-4775-83aa-897a006dd170/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -65858,7 +65858,7 @@
    "ano": 2026,
    "criacao": "09/06/2026",
    "autoria_bruta": "Markim Goya, Tião Peixoto",
-   "setor_atual": "GThialuGuiotti",
+   "setor_atual": "GMarkimGoya",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/90e3844f-d22a-4c81-816d-508a4b5d39ac/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -69577,7 +69577,7 @@
    "ano": 2026,
    "criacao": "07/04/2026",
    "autoria_bruta": "DR. GUSTAVO",
-   "setor_atual": "CCJR",
+   "setor_atual": "GPedroAzulaoJr",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/134a013e-9785-41e1-adc5-126fbbed4268/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -69997,7 +69997,7 @@
    "ano": 2026,
    "criacao": "31/03/2026",
    "autoria_bruta": "GCM ROMÁRIO POLICARPO",
-   "setor_atual": "PRES",
+   "setor_atual": "DLEG",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/3bb939e4-c363-417c-988c-a34b634ceef8/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
@@ -75365,5 +75365,106 @@
    ]
   }
  ],
- "frequencia_pdfs": []
+ "frequencia_pdfs": [
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASMSABRIL.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASMSDEFEVEREIRO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASMSDEJUNHO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMARO_.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMSJULHO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMSNOVEMBRO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMSOUTUBRO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMSSETEMBRO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/copy4_of_RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMSAGOSTO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/2025/copy_of_RELATRIODEPROJETOSEFREQUNCIASMSMAIO.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS03_compressed.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS04.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS07.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS08.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS09.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS10.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS11.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMS06.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/copy5_of_RELATRIODEPROJETOSEFREQUNCIAPARLAMENTARMS02_compressed.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  },
+  {
+   "url": "https://www.goiania.go.leg.br/processo-legislativo/frequencia-e-atuacao-parlamentar/copy_of_RELATRIODEPROJETOSEFREQUNCIASPARLAMENTARESMS05.pdf",
+   "parseavel": false,
+   "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."
+  }
+ ]
 }
