@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T14:01:13.916801+00:00",
+ "gerado_em": "2026-12-31T14:14:12.914187+00:00",
  "fonte_suap": {
   "url": "https://suap.camaragyn.go.gov.br/camara/consulta_publica/",
   "respondeu": true,
@@ -53,35 +53,35 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Bessa"
   },
   {
-   "nome": "Bruno Diniz",
+   "nome": "Bruno Diniz Machado",
    "nome_curto": "Bruno Diniz",
    "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "29",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Bruno-Diniz"
   },
   {
-   "nome": "Cabo Senna",
+   "nome": "Nataniel de Sena Soares",
    "nome_curto": "Cabo Senna",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Mobiliza",
+   "email_publico": "cabosennavereador@camaragyn.go.gov.br",
+   "gabinete": "17",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Cabo-Senna"
   },
   {
-   "nome": "Coronel Urzeda",
+   "nome": "Wellington de Urzêda Mota",
    "nome_curto": "Coronel Urzeda",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Liberal (PL)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "22",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Coronel-Urzeda"
   },
   {
-   "nome": "Daniela Da Gilka",
+   "nome": "Daniela Paula de Freitas Fernandes",
    "nome_curto": "Daniela Da Gilka",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Renovador Trabalhista Brasileiro (PRTB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "2",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Daniela-da-Gilka"
   },
   {
@@ -133,27 +133,27 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/GCM-Romario-Policarpo"
   },
   {
-   "nome": "Geverson Abel",
+   "nome": "Geverson Abel de Souza Carmo",
    "nome_curto": "Geverson Abel",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Republicanos",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "27",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Geverson-Abel"
   },
   {
-   "nome": "Henrique Alves",
+   "nome": "Henrique Alves Luiz Pereira",
    "nome_curto": "Henrique Alves",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Movimento Democrático Brasileiro (MDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "15",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Henrique-Alves"
   },
   {
-   "nome": "Heyler Leao",
+   "nome": "Heyler Luiz Leão",
    "nome_curto": "Heyler Leao",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Progressistas (PP)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "32",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Heyler-Leao"
   },
   {
@@ -165,19 +165,19 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Igor-Franco"
   },
   {
-   "nome": "Isaias Ribeiro",
+   "nome": "Isaías Ribeiro Santana",
    "nome_curto": "Isaias Ribeiro",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Republicanos",
+   "email_publico": "isaiasribeiro@camaragyn.go.gov.br",
+   "gabinete": "16",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Isaias-Ribeiro"
   },
   {
-   "nome": "Juarez Lopes",
+   "nome": "Juarez de Souza Lopes",
    "nome_curto": "Juarez Lopes",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Democrático Trabalhista (PDT)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "28",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Juarez-Lopes"
   },
   {
@@ -189,163 +189,163 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Katia"
   },
   {
-   "nome": "Leia Klebia",
+   "nome": "Léia Klebia Araujo e Vieira",
    "nome_curto": "Leia Klebia",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Podemos",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "24",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Leia-Klebia"
   },
   {
-   "nome": "Leo Jose",
+   "nome": "Leonardo José Arantes",
    "nome_curto": "Leo Jose",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Solidariedade",
+   "email_publico": "vereadorleojose@camaragyn.go.gov.br",
+   "gabinete": "14",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Leo-Jose"
   },
   {
-   "nome": "Luan Alves",
+   "nome": "Luan Deodato Machado Alves",
    "nome_curto": "Luan Alves",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Movimento Democrático Brasileiro (MDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "26",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Luan-Alves"
   },
   {
-   "nome": "Lucas Kitao",
+   "nome": "Lucas Ferreira Pires Bueno",
    "nome_curto": "Lucas Kitao",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Mobiliza",
+   "email_publico": "lucaskitao@camaragyn.go.gov.br",
+   "gabinete": "7",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Lucas-Kitao"
   },
   {
-   "nome": "Lucas Vergilio",
+   "nome": "Lucas de Castro Santos",
    "nome_curto": "Lucas Vergilio",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Movimento Democrático Brasileiro (MDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "23",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Lucas-Vergilio"
   },
   {
-   "nome": "Major Vitor Hugo",
+   "nome": "Vitor Hugo de Araújo Almeida",
    "nome_curto": "Major Vitor Hugo",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Liberal (PL)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "6",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Major-Vitor-Hugo"
   },
   {
-   "nome": "Markim Goya",
+   "nome": "Marcos Antônio da Silva",
    "nome_curto": "Markim Goya",
    "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "18",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Markim-Goya"
   },
   {
-   "nome": "Marlon",
+   "nome": "Marlon dos Santos Teixeira",
    "nome_curto": "Marlon",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Democrático Trabalhista (PDT)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "28",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Marlon"
   },
   {
-   "nome": "Michel Magul",
+   "nome": "Michel Afif Magul",
    "nome_curto": "Michel Magul",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido da Social Democracia Brasileira (PSDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "25",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Michel-Magul"
   },
   {
    "nome": "Olavo Pires",
    "nome_curto": "Olavo Pires",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Renovador Trabalhista Brasileiro (PRTB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "2",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Olavo-Pires"
   },
   {
-   "nome": "Oseias Varao",
+   "nome": "Oséias Mendes Pereira Varão",
    "nome_curto": "Oseias Varao",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido Liberal (PL)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "3",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Oseias-Varao"
   },
   {
-   "nome": "Pedro Azulao Jr",
+   "nome": "Anderson Cruz e Freire",
    "nome_curto": "Pedro Azulao Jr",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Movimento Democrático Brasileiro (MDB)",
+   "email_publico": "pedroazulaojr@camaragyn.go.gov.br",
+   "gabinete": "12",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Pedro-Azulao-Jr"
   },
   {
-   "nome": "Professor Edward",
+   "nome": "Edward Madureira Brasil",
    "nome_curto": "Professor Edward",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido dos Trabalhadores (PT)",
+   "email_publico": "professoredward@camaragyn.go.gov.br",
+   "gabinete": "31",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Professor-Edward"
   },
   {
-   "nome": "Professora Ludmylla",
+   "nome": "Ludmylla da Silva Morais",
    "nome_curto": "Professora Ludmylla",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido dos Trabalhadores (PT)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "31",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Professora-Ludmylla"
   },
   {
    "nome": "Rodrigo Rizzo",
    "nome_curto": "Rodrigo Rizzo",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido da Social Democracia Brasileira (PSDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "25",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Rodrigo-Rizzo"
   },
   {
-   "nome": "Ronilson Reis",
+   "nome": "Ronilson de Souza Reis",
    "nome_curto": "Ronilson Reis",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Solidariedade",
+   "email_publico": "ronilsonreis@camaragyn.go.gov.br",
+   "gabinete": "34",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Ronilson-Reis"
   },
   {
-   "nome": "Sanches Da Federal",
+   "nome": "Luiz Fernando Naves Sanches de Siqueira",
    "nome_curto": "Sanches Da Federal",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Progressistas (PP)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "20",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Sanches-da-Federal"
   },
   {
-   "nome": "Sargento Novandir",
+   "nome": "Novandir Rodrigues da Silva",
    "nome_curto": "Sargento Novandir",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Democrata",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "8",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Sargento-Novandir"
   },
   {
-   "nome": "Thialu Guiotti",
+   "nome": "Thialu Raphael Guiotti Lustosa",
    "nome_curto": "Thialu Guiotti",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Avante",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "1",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Thialu-Guiotti"
   },
   {
-   "nome": "Tiao Peixoto",
+   "nome": "Sebastião Peixoto",
    "nome_curto": "Tiao Peixoto",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Partido da Social Democracia Brasileira (PSDB)",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "25",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Tiao-Peixoto"
   },
   {
@@ -373,11 +373,11 @@
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Willian-Veloso"
   },
   {
-   "nome": "Zander",
+   "nome": "Zander Fábio Alves da Costa",
    "nome_curto": "Zander",
-   "partido": "não informado na ficha",
-   "email_publico": null,
-   "gabinete": null,
+   "partido": "Podemos",
+   "email_publico": "dir.comunicacao@camaragyn.go.gov.br",
+   "gabinete": "24",
    "fonte": "https://www.goiania.go.leg.br/institucional/parlamentares/Zander"
   }
  ],
@@ -57608,7 +57608,7 @@
    "ano": 2026,
    "criacao": "03/11/2026",
    "autoria_bruta": "Tião Peixoto, ANSELMO PEREIRA",
-   "setor_atual": "PROC",
+   "setor_atual": "NLEG",
    "fonte": "https://suap.camaragyn.go.gov.br/processo_eletronico/visualizar_processo/2ec686ee-93d8-4e24-b044-947326e05943/",
    "origem": "suap",
    "grupo": "propostas_de_lei",
