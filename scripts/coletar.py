@@ -2,9 +2,9 @@
 """Coletor do Radar Goiânia — só dados oficiais da Câmara Municipal de Goiânia.
 
 Fontes (nesta ordem):
-1. SUAP público (suap.camaragyn.go.gov.br/camara/consulta_publica/) — tentado a
-   cada coleta; em 24/12/2026 não respondeu desta rede (handshake TLS trava /
-   resposta vazia). O resultado da tentativa fica registrado em data.json.
+1. SUAP público (suap.camaragyn.go.gov.br/camara/consulta_publica/) — coleta
+   estruturada de processos legislativos públicos (2025 em diante), validando
+   TLS com a CA intermediária oficial indicada no certificado (yr1.i.lencr.org).
 2. Pautas de sessões (PDF) em goiania.go.leg.br — projetos e requerimentos que
    entraram em pauta, com autoria, data de criação e resumo. ATENÇÃO: pauta não
    é o total de propostas apresentadas; é o que foi pautado para sessão.
@@ -38,21 +38,26 @@ URL_SUAP = "https://suap.camaragyn.go.gov.br/camara/consulta_publica/?classifica
 
 def log(*a): print(*a, flush=True)
 
-def baixar(url, destino=None, timeout=60, tentativas=5):
-    """Baixa com curl (respeita proxy do ambiente). Retorna bytes ou None.
+def baixar(url, destino=None, timeout=60, tentativas=5, validar=None):
+    """Baixa com curl -f (rejeita HTTP 4xx/5xx e respeita proxy do ambiente).
 
-    O servidor da Câmara às vezes responde devagar e a requisição volta
-    vazia; sem retry, fichas de vereadores sumiam da coleta em silêncio
-    (visto em 24/12/2026: 44 -> 39 fichas numa execução)."""
+    O servidor da Câmara às vezes responde devagar, vazio ou com página de erro
+    HTTP; sem -f e validação do conteúdo, fichas de vereadores eram sobrescritas
+    em silêncio por "não informado na ficha"."""
     for tentativa in range(tentativas):
-        cmd = ["curl", "-sL", "--compressed", "--max-time", str(timeout), "-A", UA, url]
+        cmd = ["curl", "-sfL", "--compressed", "--max-time", str(timeout), "-A", UA, url]
         if destino: cmd += ["-o", str(destino)]
         r = subprocess.run(cmd, capture_output=True)
         time.sleep(PAUSA)
         if destino:
-            if destino.exists() and destino.stat().st_size > 0: return destino
+            if r.returncode == 0 and destino.exists() and destino.stat().st_size > 0:
+                if validar is None or validar(destino):
+                    return destino
+            if destino.exists():
+                destino.unlink(missing_ok=True)
         elif r.returncode == 0 and r.stdout:
-            return r.stdout
+            if validar is None or validar(r.stdout):
+                return r.stdout
         if tentativa < tentativas - 1: time.sleep(5 * (tentativa + 1))
     return None
 
@@ -79,32 +84,66 @@ def tentar_suap():
                            "SUAP não respondeu desta rede (TLS trava/resposta vazia). "
                            "Usando pautas/frequência oficiais em PDF como fonte.")}
 
+def _ficha_valida(bruto):
+    """Confirma que o HTML baixado é mesmo uma ficha de parlamentar (não página de erro)."""
+    t = texto_html(bruto)
+    return ("Nome:" in t or "Partido atual:" in t or "Gabinete:" in t)
+
+def _pdf_valido(caminho):
+    try:
+        with open(caminho, "rb") as f:
+            return f.read(4) == b"%PDF"
+    except OSError:
+        return False
+
+def _chave_data_br(data_str):
+    """Converte DD/MM/YYYY em chave ordenável cronologicamente (YYYY, MM, DD)."""
+    partes = (data_str or "").split("/")
+    if len(partes) == 3 and all(p.isdigit() for p in partes):
+        return (int(partes[2]), int(partes[1]), int(partes[0]))
+    return (0, 0, 0)
+
+def _partido_informado(partido):
+    p = norm(partido)
+    return bool(p) and "NAO INFORMADO" not in p and "SEM INFORMACAO" not in p
+
 # ---------------------------------------------------------------- vereadores
 def coletar_vereadores():
+    anterior = DATA / "data.json"
+    anteriores = []
+    if anterior.exists():
+        try:
+            anteriores = json.loads(anterior.read_text()).get("vereadores", [])
+        except Exception:
+            anteriores = []
+    anteriores_por_url = {v.get("fonte"): v for v in anteriores if v.get("fonte")}
+
     pagina = baixar(URL_PARLAMENTARES)
     if not pagina:
         # Site da Câmara fora do ar (visto em 26/12/2026): reaproveita as
         # fichas da última coleta boa em vez de derrubar a rodada inteira.
         # Vereador muda raramente; SUAP e pautas seguem frescos e a
         # validação continua valendo para o resto.
-        anterior = DATA / "data.json"
-        if anterior.exists():
-            vs = json.loads(anterior.read_text()).get("vereadores", [])
-            if vs:
-                log(f"AVISO: página de parlamentares não baixou; "
-                    f"reaproveitando {len(vs)} fichas da coleta anterior")
-                return vs
+        if anteriores:
+            log(f"AVISO: página de parlamentares não baixou; "
+                f"reaproveitando {len(anteriores)} fichas da coleta anterior")
+            return anteriores
         raise SystemExit("Página de parlamentares não baixou e não há coleta anterior.")
     links = sorted(set(html.unescape(l) for l in
                        re.findall(r'href="([^"]+)"', pagina.decode("utf-8", "ignore"))))
     fichas = [l for l in links if "/institucional/parlamentares/" in l
               and "anteriores" not in l and "20-Legislatura" not in l]
-    from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(max_workers=PARALELO) as ex:
-        brutos = list(ex.map(lambda u: baixar(u, timeout=90), fichas))
+    # Coleta sequencial (1 req/vez) com validação de conteúdo para evitar
+    # respostas 429/503 parciais que apagavam partido/nome/gabinete.
     vereadores = []
-    for url, bruto in zip(fichas, brutos):
-        if not bruto: continue
+    for url in fichas:
+        bruto = baixar(url, timeout=90, validar=_ficha_valida)
+        if not bruto:
+            if url in anteriores_por_url:
+                v_ant = anteriores_por_url[url]
+                log(f"AVISO: ficha não baixou ({url}); reaproveitando coleta anterior ({v_ant.get('nome_curto')})")
+                vereadores.append(v_ant)
+            continue
         t = texto_html(bruto)
         nome = re.search(r"Nome:\s*(.+?)\s+Partido", t)
         partido = re.search(r"Partido atual:\s*(.+?)(?:\s+Nascimento|\s+E-mail|\s+Gabinete|$)", t)
@@ -186,7 +225,7 @@ def coletar_pautas(anos=None):
     def uma(args):
         url, data_pauta = args
         destino = CACHE / (hashlib.sha1(url.encode()).hexdigest()[:16] + ".pdf")
-        if not destino.exists() and not baixar(url, destino, timeout=120):
+        if (not destino.exists() or not _pdf_valido(destino)) and not baixar(url, destino, timeout=120, validar=_pdf_valido):
             return None
         return parse_pauta(pdf_texto(destino), url, data_pauta)
     brutos, falhas = [], 0
@@ -265,12 +304,15 @@ def servico_de(it):
     return "outro serviço"
 
 # ---------------------------------------------------------------- frequência
-def coletar_frequencia():
+def coletar_frequencia(anos=None):
+    if anos is None:
+        anos = tuple(range(2025, datetime.now().year + 1))
     pagina = baixar(URL_FREQ)
     if not pagina: return []
     links = sorted(set(html.unescape(l) for l in
                        re.findall(r'href="([^"]+\.pdf)"', pagina.decode("utf-8", "ignore"), re.I)))
-    recentes = [l for l in links if "/2025/" in l or re.search(r"MS(0[1-9]|1[0-2])", l)]
+    recentes = [l for l in links
+                if any(f"/{a}/" in l for a in anos) or re.search(r"MS(0[1-9]|1[0-2])", l)]
     return [{"url": l, "parseavel": False,
              "nota": "PDF escaneado (imagem), sem camada de texto; presença não extraída."}
             for l in recentes]
@@ -336,17 +378,30 @@ def bundle_suap():
     bundle.write_bytes(Path(sistema).read_bytes() + pem.read_bytes())
     _bundle_suap = str(bundle); return _bundle_suap
 
-def baixar_suap(url, tentativas=6):
+def _suap_pagina_vazia(bruto):
+    """Detecta resposta válida do SUAP indicando zero resultados (comum na virada do ano)."""
+    texto = norm(texto_html(bruto))
+    if "CONSULTA PUBLICA" not in texto and "PROCESSO" not in texto:
+        return False
+    return any(msg in texto for msg in (
+        "NENHUM PROCESSO", "NENHUM ITEM", "NENHUM REGISTRO",
+        "NENHUM RESULTADO", "0 ITENS"))
+
+def baixar_suap(url, tentativas=6, permitir_vazio=False):
     """Baixa uma página da consulta validando o conteúdo: o SUAP às vezes
     devolve página de erro/limite sem o total (visto em 25/12/2026, p.36 de
-    2025) — isso conta como falha e tenta de novo com espera crescente."""
+    2025) — isso conta como falha e tenta de novo com espera crescente.
+    Na página 1 do ano corrente, aceita página válida de 0 resultados."""
     bundle = bundle_suap()
     if not bundle: return None
     for tentativa in range(tentativas):
-        r = subprocess.run(["curl", "-sL", "--compressed", "--max-time", "60",
+        r = subprocess.run(["curl", "-sfL", "--compressed", "--max-time", "60",
                             "--cacert", bundle, "-A", UA, url], capture_output=True)
         time.sleep(1.2)  # ritmo educado, ~1 requisição por segundo
-        if r.returncode == 0 and b"Total de" in r.stdout: return r.stdout
+        if r.returncode == 0 and (
+            b"Total de" in r.stdout or (permitir_vazio and _suap_pagina_vazia(r.stdout))
+        ):
+            return r.stdout
         espera = 10 * (tentativa + 1)
         log(f"SUAP: resposta inválida (rc={r.returncode}, {len(r.stdout)} bytes), "
             f"tentativa {tentativa + 1}/{tentativas}; esperando {espera}s")
@@ -375,7 +430,11 @@ def parse_suap_pagina(bruto):
     pagina = bruto.decode("utf-8", "ignore")
     texto = texto_html(bruto)
     m = RE_SUAP_TOTAL.search(texto)
-    total = int(m.group(1)) if m else None
+    if not m:
+        if _suap_pagina_vazia(bruto):
+            return 0, [], 0
+        return None, [], 0
+    total = int(m.group(1))
     uuids = RE_SUAP_UUID.findall(pagina)
     itens, restritos = [], texto.count("Finalizado Restrito") + texto.count("Em trâmite Restrito")
     achados = list(RE_SUAP_ITEM.finditer(texto))
@@ -403,12 +462,16 @@ def coletar_suap(anos):
     validação rejeitar a coleta inteira (nunca publicar contagem parcial)."""
     from urllib.parse import urlencode
     itens, info = [], {"anos": {}, "restritos": 0}
+    ano_corrente = datetime.now().year
     for ano in anos:
         pagina_n, total_ano, coletados = 1, None, []
         while True:
             q = urlencode({"classificacao": "PL", "ano": ano, "page": pagina_n,
                            "consultapublicaprocesso_form": "Enviar"})
-            bruto = baixar_suap(f"{SUAP_CONSULTA}?{q}")
+            bruto = baixar_suap(
+                f"{SUAP_CONSULTA}?{q}",
+                permitir_vazio=(pagina_n == 1 and ano == ano_corrente),
+            )
             if not bruto:
                 raise ValueError(f"SUAP não respondeu: ano {ano} página {pagina_n}")
             total, da_pagina, restritos = parse_suap_pagina(bruto)
@@ -421,7 +484,7 @@ def coletar_suap(anos):
             coletados += da_pagina; info["restritos"] += restritos
             log(f"SUAP {ano} p.{pagina_n}: {len(da_pagina)} itens "
                 f"({len(coletados)}/{total_ano})")
-            if pagina_n * 20 >= total_ano: break
+            if total_ano == 0 or pagina_n * 20 >= total_ano: break
             pagina_n += 1
             if pagina_n > 200: raise ValueError(f"SUAP {ano}: paginação não termina")
         # itens restritos não têm assunto público; a diferença total-coletados
@@ -503,7 +566,7 @@ def main():
                      "tipo": p["tipo"], "numero": p["numero"], "ano": p["ano"],
                      "ementa": p["ementa"][:240], "fonte": p["fonte"]})
     repetidos = [{"servico": s, "local": itens[0]["local"], "vezes": len(itens),
-                  "itens": sorted(itens, key=lambda x: x["data"])}
+                  "itens": sorted(itens, key=lambda x: _chave_data_br(x["data"]))}
                  for (s, _), itens in repetidos_map.items() if len(itens) >= 2]
     repetidos.sort(key=lambda r: -r["vezes"])
 
@@ -549,6 +612,10 @@ def main():
         antes_v = anterior.get("resumo", {}).get("vereadores", 0)
         if antes_v and len(vereadores) < antes_v * 0.9:
             problemas.append(f"queda de vereadores: {antes_v} -> {len(vereadores)}")
+        antes_partido = sum(1 for v in anterior.get("vereadores", []) if _partido_informado(v.get("partido")))
+        agora_partido = sum(1 for v in vereadores if _partido_informado(v.get("partido")))
+        if antes_partido >= 10 and agora_partido < antes_partido * 0.8:
+            problemas.append(f"queda de vereadores com partido: {antes_partido} -> {agora_partido}")
     if problemas:
         (DATA / "coleta_rejeitada.json").write_text(json.dumps(
             {"quando": dados["gerado_em"], "problemas": problemas,

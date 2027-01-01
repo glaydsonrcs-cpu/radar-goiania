@@ -1,4 +1,11 @@
-# Validação — coleta de 24/12/2026
+# Validação — coleta inicial de 24/12/2026
+
+> **Nota:** este arquivo registra a auditoria manual da coleta inicial (quando
+> apenas as pautas em PDF estavam ativas). A partir de 25/12/2026, a coleta
+> estruturada do SUAP (`classificacao=PL`) foi ativada em `scripts/coletar.py`
+> usando o bundle TLS com a intermediária oficial (`yr1.i.lencr.org`), e passou
+> a ser exibida no site como **apresentadas (SUAP)** em paralelo às propostas
+> **em pauta**.
 
 ## Fonte primária tentada: SUAP
 `https://suap.camaragyn.go.gov.br/camara/consulta_publica/?classificacao=PL&consultapublicaprocesso_form=Enviar`
