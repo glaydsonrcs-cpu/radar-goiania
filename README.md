@@ -13,15 +13,21 @@ sem vínculo com a Câmara.
 
 ## Fonte dos dados
 
-Tudo vem do site oficial da Câmara Municipal de Goiânia
-([goiania.go.leg.br](https://www.goiania.go.leg.br)):
+Tudo vem das fontes oficiais da Câmara Municipal de Goiânia
+([goiania.go.leg.br](https://www.goiania.go.leg.br) e
+[suap.camaragyn.go.gov.br](https://suap.camaragyn.go.gov.br/camara/consulta_publica/)):
 
 - **Parlamentares**: página oficial e ficha individual de cada vereador
   (nome, partido, e-mail e gabinete públicos — só contato público, nunca pessoal).
-- **Propostas**: pautas de sessões em PDF (2025 em diante), deduplicadas por
-  tipo + número + ano. Atenção: pauta mostra o que entrou em sessão, **não** é
-  o total de propostas apresentadas — o site chama o número de
-  "propostas em pauta".
+- **Apresentadas (SUAP)**: processos legislativos públicos (`classificacao=PL`,
+  2025 em diante) coletados da consulta pública do SUAP. Como o servidor do
+  SUAP envia apenas o certificado folha (sem a cadeia intermediária), o coletor
+  monta o bundle TLS com a intermediária oficial indicada no próprio certificado
+  (`yr1.i.lencr.org`), mantendo validação TLS completa.
+- **Em pauta (PDFs)**: pautas de sessões em PDF (2025 em diante), deduplicadas
+  por tipo + número + ano. Atenção: pauta mostra o que entrou em sessão, **não**
+  é o total de propostas apresentadas — por isso o site exibe os dois números
+  separadamente ("apresentadas (SUAP)" e "em pauta").
 - **Frequência/presença**: relatórios mensais oficiais em PDF.
 
 A classificação nos cinco grupos é automática, por palavra-chave no
@@ -67,22 +73,20 @@ python3 scripts/coletar.py
 
 ## Limites conhecidos
 
-- **SUAP**: a Câmara de Goiânia usa o SUAP
-  (`suap.camaragyn.go.gov.br`) para consulta de processos, não o SAPL. Na
-  coleta de 24/12/2026 o SUAP não respondeu (handshake TLS trava / resposta
-  vazia), então a fonte de propostas são as pautas oficiais em PDF. O coletor
-  tenta o SUAP a cada execução e registra o resultado em `data/data.json`;
-  se ele voltar a responder, dá para migrar para a consulta estruturada.
+- **SUAP (processos restritos e instabilidade)**: processos marcados como
+  restritos no SUAP não têm assunto público e ficam fora da conta. Além disso,
+  o SUAP pode ficar temporariamente indisponível; nesses casos a validação
+  rejeita a rodada incompleta e mantém a última versão boa no ar.
 - **Presença**: os relatórios mensais de frequência são PDF escaneado, sem
   camada de texto. Não extraímos números; o site linka o relatório oficial.
   Dado ausente não é falta.
 - **Votações nominais**: sem fonte oficial estruturada encontrada — não são
   exibidas.
-- **Pedidos de melhoria**: requerimento que entra em pauta em Goiânia é
-  majoritariamente sessão especial/homenagem; pedido de obra de bairro
-  provavelmente tramita por indicação/ofício e não aparece na pauta. Por isso
-  a busca por bairro e os "pedidos que voltam" cobrem só o que a pauta traz —
-  e pedido repetido não prova que a Prefeitura ignorou.
+- **Pedidos de melhoria**: pedidos de obra de bairro frequentemente tramitam
+  por indicação/ofício e podem não virar processo legislativo no SUAP nem
+  entrar na pauta de sessões. Por isso a busca por bairro e os "pedidos que
+  voltam" cobrem só o que consta nessas fontes — e pedido repetido não prova
+  que a Prefeitura ignorou.
 
 A conferência dos números (comparação com os PDFs oficiais) está em
 [`VALIDACAO.md`](VALIDACAO.md).

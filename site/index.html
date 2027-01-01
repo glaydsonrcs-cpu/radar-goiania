@@ -56,9 +56,11 @@ const GRUPOS = {
 };
 const esc = s => (s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm = s => (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const ANO_FIM = Math.max(2026, new Date(D.gerado_em).getUTCFullYear() || 2026);
+const PERIODO = "2025–" + ANO_FIM;
 document.getElementById("gerado").textContent =
   "Dados coletados em " + new Date(D.gerado_em).toLocaleString("pt-BR") +
-  " do SUAP (processos legislativos), das pautas oficiais de sessões (2025–2026) e da página oficial de parlamentares.";
+  " do SUAP (processos legislativos), das pautas oficiais de sessões (" + PERIODO + ") e da página oficial de parlamentares.";
 
 function itemHTML(p){
   return `<div class="item">
@@ -96,7 +98,7 @@ function telaVereadores(){
       </div>
       <div class="fonte">Fontes: SUAP, consulta pública de processos legislativos
         (<a href="${D.fontes.suap}" target="_blank" rel="noopener">consulta oficial</a>) e
-        pautas oficiais de sessões 2025–2026
+        pautas oficiais de sessões ${PERIODO}
         (<a href="${D.fontes.pautas}" target="_blank" rel="noopener">página oficial</a>).
         Ficha: <a href="${v.fonte}" target="_blank" rel="noopener">página oficial do parlamentar</a>.</div>
     </div>`;
@@ -133,7 +135,7 @@ function telaVereador(nome){
     ${v.email_publico ? ` · <a href="mailto:${esc(v.email_publico)}">${esc(v.email_publico)}</a> (contato público)` : ""}
     · <a href="${v.fonte}" target="_blank" rel="noopener">ficha oficial</a></p>
     <p><b>${apresentadas.length}</b> processos legislativos apresentados no SUAP e
-    <b>${minhas.length}</b> propostas em pauta de sessão, em 2025–2026.
+    <b>${minhas.length}</b> propostas em pauta de sessão, em ${PERIODO}.
     Presença nas sessões: a Câmara publica em PDF escaneado, sem texto —
     <a href="${D.fontes.frequencia}" target="_blank" rel="noopener">veja o relatório oficial de frequência</a>
     (a gente não inventa número que não dá pra ler da fonte).
@@ -160,10 +162,10 @@ function telaBairro(termo){
       achados.slice(0,200).map(p => `<div class="card">
         <div class="meta">${esc(p.autores.join(", ") || p.autoria_bruta)} · ${GRUPOS[p.grupo]} · pauta</div>
         ${itemHTML(p)}</div>`).join("") +
-      (achados.length > 200 ? "<p>Mostrando as 200 primeiras. Refine a busca.</p>" : "");
+      (achadosAp.length > 200 || achados.length > 200 ? "<p>Mostrando até as 200 primeiras de cada fonte. Refine a busca.</p>" : "");
   }
   return `<h2>Buscar por bairro ou rua</h2>
-    <p>Digite o nome do bairro ou da rua e veja tudo o que foi apresentado no SUAP e pautado em sessão em 2025–2026, e por quem.</p>
+    <p>Digite o nome do bairro ou da rua e veja tudo o que foi apresentado no SUAP e pautado em sessão em ${PERIODO}, e por quem.</p>
     <input type="search" id="busca" placeholder="Ex.: Jardim América, Rua 74, Setor Bueno…" value="${esc(termo)}">
     <div id="resultado">${resultado}</div>`;
 }
@@ -188,12 +190,12 @@ function telaComoConferimos(){
   <ul>
     <li><b>Apresentadas:</b> consulta pública de processos do SUAP
       (<a href="${D.fontes.suap}" target="_blank" rel="noopener">consulta oficial</a>),
-      classificação Processo Legislativo, 2025–2026: ${r.apresentadas_total||0} processos públicos coletados.
+      classificação Processo Legislativo, ${PERIODO}: ${r.apresentadas_total||0} processos públicos coletados.
       Processo restrito não tem assunto público e fica fora. O servidor do SUAP não envia a cadeia
       completa do certificado; nosso coletor valida o TLS com a intermediária oficial indicada no próprio certificado.</li>
     <li><b>Em pauta:</b> pautas oficiais de sessões em PDF
       (<a href="${D.fontes.pautas}" target="_blank" rel="noopener">página oficial</a>).
-      Lemos ${r.pautas_lidas} pautas de 2025–2026 e achamos ${r.propostas_unicas} propostas únicas
+      Lemos ${r.pautas_lidas} pautas de ${PERIODO} e achamos ${r.propostas_unicas} propostas únicas
       (a mesma proposta aparece em várias pautas; contamos uma vez só, por tipo+número+ano).</li>
     <li><b>Vereadores, partido e contato:</b> <a href="${D.fontes.parlamentares}" target="_blank" rel="noopener">página oficial de parlamentares</a> e a ficha de cada um.</li>
     <li><b>SUAP</b> (sistema de consulta de processos): ${esc(D.fonte_suap.observacao)}
